@@ -1,0 +1,3046 @@
+{
+  "fresh40": [
+    {
+      "id": 500,
+      "inputs": [
+        "Nueva historia",
+        "Elías fue al vivero.",
+        "¿Dónde se halla Elías en este momento?"
+      ],
+      "expected": "vivero",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Elías estaba en el vivero.",
+          "[No FARO reply]"
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Elías estaba en el vivero.",
+          "Elías está en el vivero."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 501,
+      "inputs": [
+        "Nueva historia",
+        "Lidia fue al cine.",
+        "Lidia fue al teatro.",
+        "¿Cuál es el paradero actual de Lidia?"
+      ],
+      "expected": "teatro",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Lidia estaba en el cine.",
+          "Lidia pasó del cine al teatro.",
+          "[No FARO reply]"
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Lidia estaba en el cine.",
+          "Lidia pasó del cine al teatro.",
+          "[No FARO reply]"
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 502,
+      "inputs": [
+        "Nueva historia",
+        "Santi fue al club.",
+        "Santi fue al estadio.",
+        "¿En qué sitio estaba Santi antes del estadio?"
+      ],
+      "expected": "club",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Santi estaba en el club.",
+          "Santi pasó del club al estadio.",
+          "Antes, Santi estaba en el club."
+        ],
+        "accepted": [
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Santi estaba en el club.",
+          "Santi pasó del club al estadio.",
+          "Antes, Santi estaba en el club."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 503,
+      "inputs": [
+        "Nueva historia",
+        "Vera recogió el pañuelo.",
+        "Vera viajó al puerto.",
+        "¿Me decís en qué lugar se encuentra el pañuelo ahora?"
+      ],
+      "expected": "puerto",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Vera recogió el pañuelo.",
+          "Vera estaba en el puerto.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Vera recogió el pañuelo.",
+          "Vera estaba en el puerto.",
+          "El pañuelo está en el puerto, con Vera."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 504,
+      "inputs": [
+        "Nueva historia",
+        "Cora fue al mercado.",
+        "¿En qué parte anda Cora?"
+      ],
+      "expected": "mercado",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Cora estaba en el mercado.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Cora estaba en el mercado.",
+          "Cora está en el mercado."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 505,
+      "inputs": [
+        "Nueva historia",
+        "Nilo fue al muelle.",
+        "¿Por dónde anda Nilo ahora?"
+      ],
+      "expected": "muelle",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Nilo estaba en el muelle.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Nilo estaba en el muelle.",
+          "Nilo está en el muelle."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 506,
+      "inputs": [
+        "Nueva historia",
+        "La estación está al este del hotel.",
+        "¿Qué edificio se halla al oeste de la estación?"
+      ],
+      "expected": "hotel",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "La estación está al este del hotel.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "La estación está al este del hotel.",
+          "El hotel está al oeste de la estación."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 507,
+      "inputs": [
+        "Nueva historia",
+        "Mabel fue a la plaza.",
+        "¿Dónde la puedo encontrar a Mabel?"
+      ],
+      "expected": "plaza",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Mabel estaba en la plaza.",
+          "[No FARO reply]"
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Mabel estaba en la plaza.",
+          "[No FARO reply]"
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 508,
+      "inputs": [
+        "Nueva historia",
+        "La torre está al sur del faro viejo.",
+        "¿Qué sitio se ubica al norte de la torre?"
+      ],
+      "expected": "faro viejo",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "La torre está al sur del faro viejo.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "La torre está al sur del faro viejo.",
+          "El faro viejo está al norte de la torre."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 509,
+      "inputs": [
+        "Nueva historia",
+        "Alba fue al parque.",
+        "¿Me recordás a qué lugar fue Alba?"
+      ],
+      "expected": "parque",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Alba estaba en el parque.",
+          "FARO es un organismo semántico."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Alba estaba en el parque.",
+          "FARO es un organismo semántico."
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 510,
+      "inputs": [
+        "Nueva historia",
+        "Mora es una nuba.",
+        "Mora está hecha de vidrio.",
+        "Ira es una nuba.",
+        "¿De qué material podría ser Ira?"
+      ],
+      "expected": "vidrio como posibilidad",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Mora es una nuba.",
+          "Anoté el material de Mora, vidrio.",
+          "Ira es una nuba.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Mora es una nuba.",
+          "Mora está hecha de vidrio.",
+          "Ira es una nuba.",
+          "Ira podría ser de vidrio. Es una hipótesis basada en Mora."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 511,
+      "inputs": [
+        "Nueva historia",
+        "Nico es un dalo.",
+        "Nico utiliza una sonda.",
+        "Max es un dalo.",
+        "¿Qué podría usar Max?"
+      ],
+      "expected": "sonda como posibilidad",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Nico es un dalo.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Max es un dalo.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Nico es un dalo.",
+          "Nico utiliza una sonda.",
+          "Max es un dalo.",
+          "Max podría usar una sonda. Es una hipótesis basada en Nico."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 512,
+      "inputs": [
+        "Nueva historia",
+        "Lía es una fero.",
+        "La textura de Lía es rugosa.",
+        "Inés es una fero.",
+        "¿Qué textura podría tener Inés?"
+      ],
+      "expected": "rugosa como posibilidad",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Lía es una fero.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Inés es una fero.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Lía es una fero.",
+          "La textura de Lía es rugosa.",
+          "Inés es una fero.",
+          "Para Inés, una posibilidad es «rugosa». Es una hipótesis basada en Lía."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 513,
+      "inputs": [
+        "Nueva historia",
+        "Eva es una zira.",
+        "Eva fabrica vasijas.",
+        "Ona es una zira.",
+        "¿Qué podría fabricar Ona?"
+      ],
+      "expected": "vasijas como posibilidad",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva es una zira.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Ona es una zira.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva es una zira.",
+          "Eva fabrica vasijas.",
+          "Ona es una zira.",
+          "Ona podría fabricar vasijas. Es una hipótesis basada en Eva."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 514,
+      "inputs": [
+        "Nueva historia",
+        "Ivo es un melo.",
+        "Ivo es de bronce.",
+        "Ian es un melo.",
+        "Ian es de barro.",
+        "Teo es un melo.",
+        "¿De qué material podría ser Teo?"
+      ],
+      "expected": "no elegir entre bronce y barro",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Ivo es un melo.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Ian es un melo.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Teo es un melo.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Ivo es un melo.",
+          "Ivo es de bronce.",
+          "Ian es un melo.",
+          "Ian es de barro.",
+          "Teo es un melo.",
+          "Tengo ejemplos distintos (barro y bronce). No puedo elegir uno solo para Teo."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 515,
+      "inputs": [
+        "Nueva historia",
+        "Ian es un melo.",
+        "Ian es de barro.",
+        "Ivo es un melo.",
+        "Ivo es de bronce.",
+        "Teo es un melo.",
+        "¿De qué material podría ser Teo?"
+      ],
+      "expected": "no elegir entre bronce y barro",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Ian es un melo.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Ivo es un melo.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Teo es un melo.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Ian es un melo.",
+          "Ian es de barro.",
+          "Ivo es un melo.",
+          "Ivo es de bronce.",
+          "Teo es un melo.",
+          "Tengo ejemplos distintos (barro y bronce). No puedo elegir uno solo para Teo."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 516,
+      "inputs": [
+        "Nueva historia",
+        "Ari es un lumo.",
+        "Ari es de cobre.",
+        "Teo es un lumo.",
+        "Teo es de vidrio.",
+        "¿De qué material es Teo?"
+      ],
+      "expected": "vidrio como hecho",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Ari es un lumo.",
+          "Anoté el material de Ari, cobre.",
+          "Teo es un lumo.",
+          "Anoté el material de Teo, vidrio.",
+          "El material de Teo es vidrio."
+        ],
+        "accepted": [
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Ari es un lumo.",
+          "Ari es de cobre.",
+          "Teo es un lumo.",
+          "Teo es de vidrio.",
+          "Para Teo, me dijiste «vidrio»."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 517,
+      "inputs": [
+        "Nueva historia",
+        "Elena es una fira.",
+        "Elena colecciona sellos.",
+        "Mía es una fira.",
+        "¿Qué coleccionaría Mía?"
+      ],
+      "expected": "sellos como posibilidad",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Elena es una fira.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Mía es una fira.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Elena es una fira.",
+          "Elena colecciona sellos.",
+          "Mía es una fira.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 518,
+      "inputs": [
+        "Nueva historia",
+        "Rita es una loba.",
+        "Rita es gris.",
+        "Tina es una loba.",
+        "¿Qué color podría tener Tina?"
+      ],
+      "expected": "gris como posibilidad",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Rita es una loba.",
+          "Rita es gris.",
+          "Tina es una loba.",
+          "Mi hipótesis para Tina es el color gris. Me baso en Rita, pero el ejemplo no lo garantiza."
+        ],
+        "accepted": [
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Rita es una loba.",
+          "Rita es gris.",
+          "Tina es una loba.",
+          "Mi hipótesis para Tina es el color gris. Me baso en Rita, pero el ejemplo no lo garantiza."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 519,
+      "inputs": [
+        "Nueva historia",
+        "Alfo es un zuno.",
+        "Alfo cultiva maíz.",
+        "Nora es una zuna.",
+        "¿Qué podría cultivar Nora?"
+      ],
+      "expected": "maíz posible si se interpreta la variante de género",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Alfo es un zuno.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Nora es una zuna.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Alfo es un zuno.",
+          "Alfo cultiva maíz.",
+          "Nora es una zuna.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 520,
+      "inputs": [
+        "Nueva historia",
+        "Iris tiene sed.",
+        "Iris fue al aljibe.",
+        "Renzo tiene sed.",
+        "Renzo fue al aljibe.",
+        "¿Por qué fue Renzo al aljibe?"
+      ],
+      "expected": "sed como hipótesis",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iris tiene sed.",
+          "Iris estaba en el aljibe.",
+          "Renzo tiene sed.",
+          "Renzo estaba en el aljibe.",
+          "Sé qué pasó, pero no tengo suficiente información para explicar por qué."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iris tiene sed.",
+          "Iris estaba en el aljibe.",
+          "Renzo tiene sed.",
+          "Renzo estaba en el aljibe.",
+          "Puede que haya sido porque tenía sed. El relato no confirma el motivo."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 521,
+      "inputs": [
+        "Nueva historia",
+        "Leo tiene hambre.",
+        "Leo fue al puesto.",
+        "Mara tiene hambre.",
+        "Mara fue al puesto porque perdió una moneda.",
+        "¿Por qué fue Mara al puesto?"
+      ],
+      "expected": "perdió una moneda",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Leo tiene hambre.",
+          "Leo estaba en el puesto.",
+          "Mara tiene hambre.",
+          "Mara fue al puesto porque perdió una moneda.",
+          "Porque perdió una moneda."
+        ],
+        "accepted": [
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Leo tiene hambre.",
+          "Leo estaba en el puesto.",
+          "Mara tiene hambre.",
+          "Mara fue al puesto porque perdió una moneda.",
+          "Porque perdió una moneda."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 522,
+      "inputs": [
+        "Nueva historia",
+        "Ema tiene sed.",
+        "Ema fue al río.",
+        "Paz tiene hambre.",
+        "Paz fue al río.",
+        "¿Por qué fue Paz al río?"
+      ],
+      "expected": "motivo no establecido",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Ema tiene sed.",
+          "Ema estaba en el río.",
+          "Paz tiene hambre.",
+          "Paz estaba en el río.",
+          "Sé qué pasó, pero no tengo suficiente información para explicar por qué."
+        ],
+        "accepted": [
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Ema tiene sed.",
+          "Ema estaba en el río.",
+          "Paz tiene hambre.",
+          "Paz estaba en el río.",
+          "Sé qué pasó, pero no tengo suficiente información para explicar por qué."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 523,
+      "inputs": [
+        "Nueva historia",
+        "Sol tiene sed.",
+        "Sol recogió el termo.",
+        "Eva tiene sed.",
+        "Eva recogió el termo.",
+        "¿Por qué tomó Eva el termo?"
+      ],
+      "expected": "sed como hipótesis",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Sol tiene sed.",
+          "Sol recogió el termo.",
+          "Eva tiene sed.",
+          "Eva recogió el termo.",
+          "Sé qué pasó, pero no tengo suficiente información para explicar por qué."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Sol tiene sed.",
+          "Sol recogió el termo.",
+          "Eva tiene sed.",
+          "Eva recogió el termo.",
+          "Puede que haya sido porque tenía sed. El relato no confirma el motivo."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 524,
+      "inputs": [
+        "Nueva historia",
+        "Nico tiene hambre.",
+        "Nico fue al bar.",
+        "Tomás tiene hambre.",
+        "Tomás fue al bar.",
+        "¿Por qué fue Tomás al bar?"
+      ],
+      "expected": "hambre como hipótesis",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Nico tiene hambre.",
+          "Nico estaba en el bar.",
+          "Tomás tiene hambre.",
+          "Tomás estaba en el bar.",
+          "Sé qué pasó, pero no tengo suficiente información para explicar por qué."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Nico tiene hambre.",
+          "Nico estaba en el bar.",
+          "Tomás tiene hambre.",
+          "Tomás estaba en el bar.",
+          "Puede que haya sido porque tenía hambre. El relato no confirma el motivo."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 525,
+      "inputs": [
+        "Nueva historia",
+        "Teo está cansado.",
+        "Teo fue al refugio.",
+        "Dani está cansado.",
+        "Dani fue al refugio.",
+        "¿Por qué fue Dani al refugio?"
+      ],
+      "expected": "cansancio como hipótesis",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Teo está cansado.",
+          "Teo estaba en el refugio.",
+          "Dani está cansado.",
+          "Dani estaba en el refugio.",
+          "Sé qué pasó, pero no tengo suficiente información para explicar por qué."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Teo está cansado.",
+          "Teo estaba en el refugio.",
+          "Dani está cansado.",
+          "Dani estaba en el refugio.",
+          "Puede que haya sido porque sentía cansancio. El relato no confirma el motivo."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 526,
+      "inputs": [
+        "Nueva historia",
+        "Luz tenía ganas de dormir.",
+        "Se acostó en la cama.",
+        "¿Por qué se acostó?"
+      ],
+      "expected": "dormir como posibilidad",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Luz tenía ganas de dormir.",
+          "Luz se acostó en la cama.",
+          "Tal vez quería dormir. No me contaste el motivo."
+        ],
+        "accepted": [
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Luz tenía ganas de dormir.",
+          "Luz se acostó en la cama.",
+          "Tal vez quería dormir. No me contaste el motivo."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 527,
+      "inputs": [
+        "Nueva historia",
+        "Para evitar el frío, Vera cerró la ventana.",
+        "¿Con qué fin cerró la ventana?"
+      ],
+      "expected": "evitar el frío",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Vera cerró la ventana para evitar el frío.",
+          "Para evitar el frío."
+        ],
+        "accepted": [
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Vera cerró la ventana para evitar el frío.",
+          "Para evitar el frío."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 528,
+      "inputs": [
+        "Nueva historia",
+        "Marta tenía hambre, pero fue al kiosco a comprar pilas.",
+        "¿Por qué fue Marta al kiosco?"
+      ],
+      "expected": "comprar pilas",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 529,
+      "inputs": [
+        "Nueva historia",
+        "Leo tiene sed.",
+        "Leo fue al pozo.",
+        "Eva tiene sed.",
+        "Eva fue al pozo.",
+        "¿Qué llevó a Eva al pozo?"
+      ],
+      "expected": "sed como posibilidad",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Leo tiene sed.",
+          "Leo estaba en el pozo.",
+          "Eva tiene sed.",
+          "Eva estaba en el pozo.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Leo tiene sed.",
+          "Leo estaba en el pozo.",
+          "Eva tiene sed.",
+          "Eva estaba en el pozo.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 530,
+      "inputs": [
+        "Nueva historia",
+        "Si algo es tenue, entonces es visible.",
+        "Si algo es visible, es detectable.",
+        "Doro es tenue.",
+        "¿Es Doro detectable?"
+      ],
+      "expected": "sí",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Voy a usar esa regla en este relato.",
+          "Voy a usar esa regla en este relato.",
+          "Doro es tenue.",
+          "Sí, según las reglas de esta historia."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 531,
+      "inputs": [
+        "Nueva historia",
+        "Si algo es liso y húmedo, es resbaladizo.",
+        "Nilo es liso.",
+        "¿Es Nilo resbaladizo?"
+      ],
+      "expected": "indeterminado",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Voy a usar esa regla en este relato.",
+          "Nilo es liso.",
+          "Con esas reglas no puedo determinarlo."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 532,
+      "inputs": [
+        "Nueva historia",
+        "Si alguien es paciente, es sereno.",
+        "Lía es sereno.",
+        "¿Es Lía paciente?"
+      ],
+      "expected": "indeterminado",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Voy a usar esa regla en este relato.",
+          "Lía es sereno.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 533,
+      "inputs": [
+        "Nueva historia",
+        "Si algo es redondo, no es cuadrado.",
+        "Miro es redondo.",
+        "¿Es Miro cuadrado?"
+      ],
+      "expected": "no",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Necesito una condición más simple. Por ejemplo, «Si hay luz y llega el equipo, podemos ensayar». Separá las alternativas en mensajes distintos.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Voy a usar esa regla en este relato.",
+          "Miro es redondo.",
+          "No, según las reglas de esta historia."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 534,
+      "inputs": [
+        "Nueva historia",
+        "Si algo es suave, es ligero.",
+        "Si algo es ligero, es suave.",
+        "¿Es Rilo ligero?"
+      ],
+      "expected": "indeterminado",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Voy a usar esa regla en este relato.",
+          "Voy a usar esa regla en este relato.",
+          "Con esas reglas no puedo determinarlo."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 535,
+      "inputs": [
+        "Nueva historia",
+        "Si algo es tibio, es templado.",
+        "Luno es tibio.",
+        "Luno no es templado.",
+        "¿Es Luno templado?"
+      ],
+      "expected": "contradicción",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Voy a usar esa regla en este relato.",
+          "Luno es tibio.",
+          "Luno no es templado.",
+          "Hay datos incompatibles sobre esa propiedad."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 536,
+      "inputs": [
+        "Nueva historia",
+        "Si algo es rojo y pesado, es valioso.",
+        "Dano es pesado.",
+        "Dano es rojo.",
+        "¿Es Dano valioso?"
+      ],
+      "expected": "sí",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Dano es rojo.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Voy a usar esa regla en este relato.",
+          "Dano es pesado.",
+          "Dano es rojo.",
+          "Sí, según las reglas de esta historia."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 537,
+      "inputs": [
+        "Nueva historia",
+        "Si algo es claro, es brillante.",
+        "Si algo es brillante, es visible.",
+        "Si algo es visible, es detectable.",
+        "Fino es claro.",
+        "¿Es Fino detectable?"
+      ],
+      "expected": "sí",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "Entendido. Voy a tener en cuenta esa posibilidad.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Voy a usar esa regla en este relato.",
+          "Voy a usar esa regla en este relato.",
+          "Voy a usar esa regla en este relato.",
+          "Fino es claro.",
+          "Sí, según las reglas de esta historia."
+        ],
+        "accepted": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 538,
+      "inputs": [
+        "Nueva historia",
+        "Todo lo que es frágil es delicado.",
+        "Nero es frágil.",
+        "¿Es Nero delicado?"
+      ],
+      "expected": "sí",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Nero es frágil.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 539,
+      "inputs": [
+        "Nueva historia",
+        "Si alguien es amable, es paciente.",
+        "Si alguien es paciente, es tolerante.",
+        "Sara es amable.",
+        "¿Podemos concluir que Sara es tolerante?"
+      ],
+      "expected": "sí",
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Voy a usar esa regla en este relato.",
+          "No pude identificar con precisión qué dato me pedís.",
+          "Sara es amable.",
+          "No pude identificar con precisión qué dato me pedís."
+        ],
+        "accepted": [
+          0
+        ]
+      }
+    }
+  ],
+  "known_standard12": [
+    {
+      "id": 410,
+      "inputs": [
+        "Nueva historia",
+        "Paz fue al lago.",
+        "Paz recogió el vaso.",
+        "Paz fue al cine.",
+        "Luis fue al cine.",
+        "Paz le dio el vaso a Luis.",
+        "El cine está al norte del lago.",
+        "¿Dónde estaba Paz antes del cine?",
+        "¿Cómo voy desde el cine hasta el lago?",
+        "¿Dónde está Paz?",
+        "¿Quién entregó el vaso a Luis?",
+        "¿Quién recibió el vaso?"
+      ],
+      "expected": [
+        "lago",
+        "sur",
+        "cine",
+        "Paz",
+        "Luis"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Paz estaba en el lago.",
+          "Paz recogió el vaso.",
+          "Paz pasó del lago al cine.",
+          "Luis estaba en el cine.",
+          "Paz le dio el vaso a Luis.",
+          "El cine está al norte del lago.",
+          "Antes, Paz estaba en el lago.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el lago.",
+          "Paz está en el cine.",
+          "Paz le entregó el vaso a Luis.",
+          "Luis recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Paz estaba en el lago.",
+          "Paz recogió el vaso.",
+          "Paz pasó del lago al cine.",
+          "Luis estaba en el cine.",
+          "Paz le dio el vaso a Luis.",
+          "El cine está al norte del lago.",
+          "Antes, Paz estaba en el lago.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el lago.",
+          "Paz está en el cine.",
+          "Paz le entregó el vaso a Luis.",
+          "Luis recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 412,
+      "inputs": [
+        "Nueva historia",
+        "Paz fue al puerto.",
+        "Paz recogió el libro.",
+        "Paz fue al teatro.",
+        "Hugo fue al teatro.",
+        "Paz le dio el libro a Hugo.",
+        "El teatro está al norte del puerto.",
+        "¿Dónde estaba Paz antes del teatro?",
+        "¿Quién entregó el libro a Hugo?",
+        "¿Cómo voy desde el teatro hasta el puerto?",
+        "¿Quién recibió el libro?",
+        "¿Dónde está Paz?"
+      ],
+      "expected": [
+        "puerto",
+        "Paz",
+        "sur",
+        "Hugo",
+        "teatro"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Paz estaba en el puerto.",
+          "Paz recogió el libro.",
+          "Paz pasó del puerto al teatro.",
+          "Hugo estaba en el teatro.",
+          "Paz le dio el libro a Hugo.",
+          "El teatro está al norte del puerto.",
+          "Antes, Paz estaba en el puerto.",
+          "Paz le entregó el libro a Hugo.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el puerto.",
+          "Hugo recibió el libro.",
+          "Paz está en el teatro."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Paz estaba en el puerto.",
+          "Paz recogió el libro.",
+          "Paz pasó del puerto al teatro.",
+          "Hugo estaba en el teatro.",
+          "Paz le dio el libro a Hugo.",
+          "El teatro está al norte del puerto.",
+          "Antes, Paz estaba en el puerto.",
+          "Paz le entregó el libro a Hugo.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el puerto.",
+          "Hugo recibió el libro.",
+          "Paz está en el teatro."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 414,
+      "inputs": [
+        "Nueva historia",
+        "Inés fue al cine.",
+        "Inés recogió el vaso.",
+        "Inés fue al puerto.",
+        "Paz fue al puerto.",
+        "Inés le dio el vaso a Paz.",
+        "El puerto está al norte del cine.",
+        "¿Dónde estaba Inés antes del puerto?",
+        "¿Quién entregó el vaso a Paz?",
+        "¿Dónde está Inés?",
+        "¿Quién recibió el vaso?",
+        "¿Cómo voy desde el puerto hasta el cine?"
+      ],
+      "expected": [
+        "cine",
+        "Inés",
+        "puerto",
+        "Paz",
+        "sur"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el cine.",
+          "Inés recogió el vaso.",
+          "Inés pasó del cine al puerto.",
+          "Paz estaba en el puerto.",
+          "Inés le dio el vaso a Paz.",
+          "El puerto está al norte del cine.",
+          "Antes, Inés estaba en el cine.",
+          "Inés le entregó el vaso a Paz.",
+          "Inés está en el puerto.",
+          "Paz recibió el vaso.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el cine.",
+          "Inés recogió el vaso.",
+          "Inés pasó del cine al puerto.",
+          "Paz estaba en el puerto.",
+          "Inés le dio el vaso a Paz.",
+          "El puerto está al norte del cine.",
+          "Antes, Inés estaba en el cine.",
+          "Inés le entregó el vaso a Paz.",
+          "Inés está en el puerto.",
+          "Paz recibió el vaso.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 416,
+      "inputs": [
+        "Nueva historia",
+        "Iván fue al cine.",
+        "Iván recogió el libro.",
+        "Iván fue al lago.",
+        "Mara fue al lago.",
+        "Iván le dio el libro a Mara.",
+        "El lago está al norte del cine.",
+        "¿Dónde está Iván?",
+        "¿Quién recibió el libro?",
+        "¿Cómo voy desde el lago hasta el cine?",
+        "¿Dónde estaba Iván antes del lago?",
+        "¿Quién entregó el libro a Mara?"
+      ],
+      "expected": [
+        "lago",
+        "Mara",
+        "sur",
+        "cine",
+        "Iván"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iván estaba en el cine.",
+          "Iván recogió el libro.",
+          "Iván pasó del cine al lago.",
+          "Mara estaba en el lago.",
+          "Iván le dio el libro a Mara.",
+          "El lago está al norte del cine.",
+          "Iván está en el lago.",
+          "Mara recibió el libro.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine.",
+          "Antes, Iván estaba en el cine.",
+          "Iván le entregó el libro a Mara."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iván estaba en el cine.",
+          "Iván recogió el libro.",
+          "Iván pasó del cine al lago.",
+          "Mara estaba en el lago.",
+          "Iván le dio el libro a Mara.",
+          "El lago está al norte del cine.",
+          "Iván está en el lago.",
+          "Mara recibió el libro.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine.",
+          "Antes, Iván estaba en el cine.",
+          "Iván le entregó el libro a Mara."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 418,
+      "inputs": [
+        "Nueva historia",
+        "Eva fue al taller.",
+        "Eva recogió el vaso.",
+        "Eva fue al teatro.",
+        "Luis fue al teatro.",
+        "Eva le dio el vaso a Luis.",
+        "El teatro está al norte del taller.",
+        "¿Quién entregó el vaso a Luis?",
+        "¿Cómo voy desde el teatro hasta el taller?",
+        "¿Dónde está Eva?",
+        "¿Dónde estaba Eva antes del teatro?",
+        "¿Quién recibió el vaso?"
+      ],
+      "expected": [
+        "Eva",
+        "sur",
+        "teatro",
+        "taller",
+        "Luis"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el taller.",
+          "Eva recogió el vaso.",
+          "Eva pasó del taller al teatro.",
+          "Luis estaba en el teatro.",
+          "Eva le dio el vaso a Luis.",
+          "El teatro está al norte del taller.",
+          "Eva le entregó el vaso a Luis.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el taller.",
+          "Eva está en el teatro.",
+          "Antes, Eva estaba en el taller.",
+          "Luis recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el taller.",
+          "Eva recogió el vaso.",
+          "Eva pasó del taller al teatro.",
+          "Luis estaba en el teatro.",
+          "Eva le dio el vaso a Luis.",
+          "El teatro está al norte del taller.",
+          "Eva le entregó el vaso a Luis.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el taller.",
+          "Eva está en el teatro.",
+          "Antes, Eva estaba en el taller.",
+          "Luis recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 420,
+      "inputs": [
+        "Nueva historia",
+        "Eva fue al cine.",
+        "Eva recogió el vaso.",
+        "Eva fue al puerto.",
+        "Hugo fue al puerto.",
+        "Eva le dio el vaso a Hugo.",
+        "El puerto está al norte del cine.",
+        "¿Quién recibió el vaso?",
+        "¿Cómo voy desde el puerto hasta el cine?",
+        "¿Dónde estaba Eva antes del puerto?",
+        "¿Quién entregó el vaso a Hugo?",
+        "¿Dónde está Eva?"
+      ],
+      "expected": [
+        "Hugo",
+        "sur",
+        "cine",
+        "Eva",
+        "puerto"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el cine.",
+          "Eva recogió el vaso.",
+          "Eva pasó del cine al puerto.",
+          "Hugo estaba en el puerto.",
+          "Eva le dio el vaso a Hugo.",
+          "El puerto está al norte del cine.",
+          "Hugo recibió el vaso.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine.",
+          "Antes, Eva estaba en el cine.",
+          "Eva le entregó el vaso a Hugo.",
+          "Eva está en el puerto."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el cine.",
+          "Eva recogió el vaso.",
+          "Eva pasó del cine al puerto.",
+          "Hugo estaba en el puerto.",
+          "Eva le dio el vaso a Hugo.",
+          "El puerto está al norte del cine.",
+          "Hugo recibió el vaso.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine.",
+          "Antes, Eva estaba en el cine.",
+          "Eva le entregó el vaso a Hugo.",
+          "Eva está en el puerto."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 422,
+      "inputs": [
+        "Nueva historia",
+        "Eva fue al teatro.",
+        "Eva recogió el vaso.",
+        "Eva fue al lago.",
+        "Inés fue al lago.",
+        "Eva le dio el vaso a Inés.",
+        "El lago está al norte del teatro.",
+        "¿Dónde está Eva?",
+        "¿Quién entregó el vaso a Inés?",
+        "¿Cómo voy desde el lago hasta el teatro?",
+        "¿Quién recibió el vaso?",
+        "¿Dónde estaba Eva antes del lago?"
+      ],
+      "expected": [
+        "lago",
+        "Eva",
+        "sur",
+        "Inés",
+        "teatro"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el teatro.",
+          "Eva recogió el vaso.",
+          "Eva pasó del teatro al lago.",
+          "Inés estaba en el lago.",
+          "Eva le dio el vaso a Inés.",
+          "El lago está al norte del teatro.",
+          "Eva está en el lago.",
+          "Eva le entregó el vaso a Inés.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el teatro.",
+          "Inés recibió el vaso.",
+          "Antes, Eva estaba en el teatro."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el teatro.",
+          "Eva recogió el vaso.",
+          "Eva pasó del teatro al lago.",
+          "Inés estaba en el lago.",
+          "Eva le dio el vaso a Inés.",
+          "El lago está al norte del teatro.",
+          "Eva está en el lago.",
+          "Eva le entregó el vaso a Inés.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el teatro.",
+          "Inés recibió el vaso.",
+          "Antes, Eva estaba en el teatro."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 424,
+      "inputs": [
+        "Nueva historia",
+        "Iván fue al museo.",
+        "Iván recogió el libro.",
+        "Iván fue al cine.",
+        "Luis fue al cine.",
+        "Iván le dio el libro a Luis.",
+        "El cine está al norte del museo.",
+        "¿Dónde está Iván?",
+        "¿Quién recibió el libro?",
+        "¿Quién entregó el libro a Luis?",
+        "¿Cómo voy desde el cine hasta el museo?",
+        "¿Dónde estaba Iván antes del cine?"
+      ],
+      "expected": [
+        "cine",
+        "Luis",
+        "Iván",
+        "sur",
+        "museo"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iván estaba en el museo.",
+          "Iván recogió el libro.",
+          "Iván pasó del museo al cine.",
+          "Luis estaba en el cine.",
+          "Iván le dio el libro a Luis.",
+          "El cine está al norte del museo.",
+          "Iván está en el cine.",
+          "Luis recibió el libro.",
+          "Iván le entregó el libro a Luis.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el museo.",
+          "Antes, Iván estaba en el museo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iván estaba en el museo.",
+          "Iván recogió el libro.",
+          "Iván pasó del museo al cine.",
+          "Luis estaba en el cine.",
+          "Iván le dio el libro a Luis.",
+          "El cine está al norte del museo.",
+          "Iván está en el cine.",
+          "Luis recibió el libro.",
+          "Iván le entregó el libro a Luis.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el museo.",
+          "Antes, Iván estaba en el museo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 426,
+      "inputs": [
+        "Nueva historia",
+        "Inés fue al museo.",
+        "Inés recogió el vaso.",
+        "Inés fue al lago.",
+        "Leo fue al lago.",
+        "Inés le dio el vaso a Leo.",
+        "El lago está al norte del museo.",
+        "¿Dónde está Inés?",
+        "¿Cómo voy desde el lago hasta el museo?",
+        "¿Quién recibió el vaso?",
+        "¿Quién entregó el vaso a Leo?",
+        "¿Dónde estaba Inés antes del lago?"
+      ],
+      "expected": [
+        "lago",
+        "sur",
+        "Leo",
+        "Inés",
+        "museo"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el museo.",
+          "Inés recogió el vaso.",
+          "Inés pasó del museo al lago.",
+          "Leo estaba en el lago.",
+          "Inés le dio el vaso a Leo.",
+          "El lago está al norte del museo.",
+          "Inés está en el lago.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el museo.",
+          "Leo recibió el vaso.",
+          "Inés le entregó el vaso a Leo.",
+          "Antes, Inés estaba en el museo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el museo.",
+          "Inés recogió el vaso.",
+          "Inés pasó del museo al lago.",
+          "Leo estaba en el lago.",
+          "Inés le dio el vaso a Leo.",
+          "El lago está al norte del museo.",
+          "Inés está en el lago.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el museo.",
+          "Leo recibió el vaso.",
+          "Inés le entregó el vaso a Leo.",
+          "Antes, Inés estaba en el museo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 428,
+      "inputs": [
+        "Nueva historia",
+        "Luis fue al teatro.",
+        "Luis recogió el vaso.",
+        "Luis fue al puerto.",
+        "Leo fue al puerto.",
+        "Luis le dio el vaso a Leo.",
+        "El puerto está al norte del teatro.",
+        "¿Quién entregó el vaso a Leo?",
+        "¿Cómo voy desde el puerto hasta el teatro?",
+        "¿Dónde está Luis?",
+        "¿Dónde estaba Luis antes del puerto?",
+        "¿Quién recibió el vaso?"
+      ],
+      "expected": [
+        "Luis",
+        "sur",
+        "puerto",
+        "teatro",
+        "Leo"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Luis estaba en el teatro.",
+          "Luis recogió el vaso.",
+          "Luis pasó del teatro al puerto.",
+          "Leo estaba en el puerto.",
+          "Luis le dio el vaso a Leo.",
+          "El puerto está al norte del teatro.",
+          "Luis le entregó el vaso a Leo.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el teatro.",
+          "Luis está en el puerto.",
+          "Antes, Luis estaba en el teatro.",
+          "Leo recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Luis estaba en el teatro.",
+          "Luis recogió el vaso.",
+          "Luis pasó del teatro al puerto.",
+          "Leo estaba en el puerto.",
+          "Luis le dio el vaso a Leo.",
+          "El puerto está al norte del teatro.",
+          "Luis le entregó el vaso a Leo.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el teatro.",
+          "Luis está en el puerto.",
+          "Antes, Luis estaba en el teatro.",
+          "Leo recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 430,
+      "inputs": [
+        "Nueva historia",
+        "Inés fue al taller.",
+        "Inés recogió el mapa.",
+        "Inés fue al cine.",
+        "Hugo fue al cine.",
+        "Inés le dio el mapa a Hugo.",
+        "El cine está al norte del taller.",
+        "¿Cómo voy desde el cine hasta el taller?",
+        "¿Dónde estaba Inés antes del cine?",
+        "¿Quién recibió el mapa?",
+        "¿Dónde está Inés?",
+        "¿Quién entregó el mapa a Hugo?"
+      ],
+      "expected": [
+        "sur",
+        "taller",
+        "Hugo",
+        "cine",
+        "Inés"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el taller.",
+          "Inés recogió el mapa.",
+          "Inés pasó del taller al cine.",
+          "Hugo estaba en el cine.",
+          "Inés le dio el mapa a Hugo.",
+          "El cine está al norte del taller.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el taller.",
+          "Antes, Inés estaba en el taller.",
+          "Hugo recibió el mapa.",
+          "Inés está en el cine.",
+          "Inés le entregó el mapa a Hugo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el taller.",
+          "Inés recogió el mapa.",
+          "Inés pasó del taller al cine.",
+          "Hugo estaba en el cine.",
+          "Inés le dio el mapa a Hugo.",
+          "El cine está al norte del taller.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el taller.",
+          "Antes, Inés estaba en el taller.",
+          "Hugo recibió el mapa.",
+          "Inés está en el cine.",
+          "Inés le entregó el mapa a Hugo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 432,
+      "inputs": [
+        "Nueva historia",
+        "Hugo fue al cine.",
+        "Hugo recogió el vaso.",
+        "Hugo fue al taller.",
+        "Inés fue al taller.",
+        "Hugo le dio el vaso a Inés.",
+        "El taller está al norte del cine.",
+        "¿Quién entregó el vaso a Inés?",
+        "¿Quién recibió el vaso?",
+        "¿Dónde está Hugo?",
+        "¿Dónde estaba Hugo antes del taller?",
+        "¿Cómo voy desde el taller hasta el cine?"
+      ],
+      "expected": [
+        "Hugo",
+        "Inés",
+        "taller",
+        "cine",
+        "sur"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Hugo estaba en el cine.",
+          "Hugo recogió el vaso.",
+          "Hugo pasó del cine al taller.",
+          "Inés estaba en el taller.",
+          "Hugo le dio el vaso a Inés.",
+          "El taller está al norte del cine.",
+          "Hugo le entregó el vaso a Inés.",
+          "Inés recibió el vaso.",
+          "Hugo está en el taller.",
+          "Antes, Hugo estaba en el cine.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Hugo estaba en el cine.",
+          "Hugo recogió el vaso.",
+          "Hugo pasó del cine al taller.",
+          "Inés estaba en el taller.",
+          "Hugo le dio el vaso a Inés.",
+          "El taller está al norte del cine.",
+          "Hugo le entregó el vaso a Inés.",
+          "Inés recibió el vaso.",
+          "Hugo está en el taller.",
+          "Antes, Hugo estaba en el cine.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "known_variant12": [
+    {
+      "id": 411,
+      "inputs": [
+        "Nueva historia",
+        "Paz fue al lago.",
+        "Paz recogió el vaso.",
+        "Paz fue al cine.",
+        "Luis fue al cine.",
+        "Paz le dio el vaso a Luis.",
+        "El cine está al norte del lago.",
+        "¿En qué lugar estaba Paz antes del cine?",
+        "¿Cómo puedo llegar desde el cine hasta el lago?",
+        "¿En qué lugar se encuentra Paz?",
+        "¿Quién dio el vaso a Luis?",
+        "¿A quién le dio Paz el vaso?"
+      ],
+      "expected": [
+        "lago",
+        "sur",
+        "cine",
+        "Paz",
+        "Luis"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Paz estaba en el lago.",
+          "Paz recogió el vaso.",
+          "Paz pasó del lago al cine.",
+          "Luis estaba en el cine.",
+          "Paz le dio el vaso a Luis.",
+          "El cine está al norte del lago.",
+          "Antes, Paz estaba en el lago.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el lago.",
+          "[No FARO reply]",
+          "Paz le entregó el vaso a Luis.",
+          "Luis recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Paz estaba en el lago.",
+          "Paz recogió el vaso.",
+          "Paz pasó del lago al cine.",
+          "Luis estaba en el cine.",
+          "Paz le dio el vaso a Luis.",
+          "El cine está al norte del lago.",
+          "Antes, Paz estaba en el lago.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el lago.",
+          "Paz está en el cine.",
+          "Paz le entregó el vaso a Luis.",
+          "Luis recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 413,
+      "inputs": [
+        "Nueva historia",
+        "Paz fue al puerto.",
+        "Paz recogió el libro.",
+        "Paz fue al teatro.",
+        "Hugo fue al teatro.",
+        "Paz le dio el libro a Hugo.",
+        "El teatro está al norte del puerto.",
+        "¿En qué lugar estaba Paz antes del teatro?",
+        "¿Quién dio el libro a Hugo?",
+        "¿Cómo puedo llegar desde el teatro hasta el puerto?",
+        "¿A quién le dio Paz el libro?",
+        "¿En qué lugar se encuentra Paz?"
+      ],
+      "expected": [
+        "puerto",
+        "Paz",
+        "sur",
+        "Hugo",
+        "teatro"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Paz estaba en el puerto.",
+          "Paz recogió el libro.",
+          "Paz pasó del puerto al teatro.",
+          "Hugo estaba en el teatro.",
+          "Paz le dio el libro a Hugo.",
+          "El teatro está al norte del puerto.",
+          "Antes, Paz estaba en el puerto.",
+          "Paz le entregó el libro a Hugo.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el puerto.",
+          "Hugo recibió el libro.",
+          "[No FARO reply]"
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Paz estaba en el puerto.",
+          "Paz recogió el libro.",
+          "Paz pasó del puerto al teatro.",
+          "Hugo estaba en el teatro.",
+          "Paz le dio el libro a Hugo.",
+          "El teatro está al norte del puerto.",
+          "Antes, Paz estaba en el puerto.",
+          "Paz le entregó el libro a Hugo.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el puerto.",
+          "Hugo recibió el libro.",
+          "Paz está en el teatro."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 415,
+      "inputs": [
+        "Nueva historia",
+        "Inés fue al cine.",
+        "Inés recogió el vaso.",
+        "Inés fue al puerto.",
+        "Paz fue al puerto.",
+        "Inés le dio el vaso a Paz.",
+        "El puerto está al norte del cine.",
+        "¿En qué lugar estaba Inés antes del puerto?",
+        "¿Quién dio el vaso a Paz?",
+        "¿En qué lugar se encuentra Inés?",
+        "¿A quién le dio Inés el vaso?",
+        "¿Cómo puedo llegar desde el puerto hasta el cine?"
+      ],
+      "expected": [
+        "cine",
+        "Inés",
+        "puerto",
+        "Paz",
+        "sur"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el cine.",
+          "Inés recogió el vaso.",
+          "Inés pasó del cine al puerto.",
+          "Paz estaba en el puerto.",
+          "Inés le dio el vaso a Paz.",
+          "El puerto está al norte del cine.",
+          "Antes, Inés estaba en el cine.",
+          "Inés le entregó el vaso a Paz.",
+          "[No FARO reply]",
+          "Paz recibió el vaso.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine."
+        ],
+        "accepted": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el cine.",
+          "Inés recogió el vaso.",
+          "Inés pasó del cine al puerto.",
+          "Paz estaba en el puerto.",
+          "Inés le dio el vaso a Paz.",
+          "El puerto está al norte del cine.",
+          "Antes, Inés estaba en el cine.",
+          "Inés le entregó el vaso a Paz.",
+          "Inés está en el puerto.",
+          "Paz recibió el vaso.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 417,
+      "inputs": [
+        "Nueva historia",
+        "Iván fue al cine.",
+        "Iván recogió el libro.",
+        "Iván fue al lago.",
+        "Mara fue al lago.",
+        "Iván le dio el libro a Mara.",
+        "El lago está al norte del cine.",
+        "¿En qué lugar se encuentra Iván?",
+        "¿A quién le dio Iván el libro?",
+        "¿Cómo puedo llegar desde el lago hasta el cine?",
+        "¿En qué lugar estaba Iván antes del lago?",
+        "¿Quién dio el libro a Mara?"
+      ],
+      "expected": [
+        "lago",
+        "Mara",
+        "sur",
+        "cine",
+        "Iván"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iván estaba en el cine.",
+          "Iván recogió el libro.",
+          "Iván pasó del cine al lago.",
+          "Mara estaba en el lago.",
+          "Iván le dio el libro a Mara.",
+          "El lago está al norte del cine.",
+          "[No FARO reply]",
+          "Mara recibió el libro.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine.",
+          "Antes, Iván estaba en el cine.",
+          "Iván le entregó el libro a Mara."
+        ],
+        "accepted": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iván estaba en el cine.",
+          "Iván recogió el libro.",
+          "Iván pasó del cine al lago.",
+          "Mara estaba en el lago.",
+          "Iván le dio el libro a Mara.",
+          "El lago está al norte del cine.",
+          "Iván está en el lago.",
+          "Mara recibió el libro.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine.",
+          "Antes, Iván estaba en el cine.",
+          "Iván le entregó el libro a Mara."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 419,
+      "inputs": [
+        "Nueva historia",
+        "Eva fue al taller.",
+        "Eva recogió el vaso.",
+        "Eva fue al teatro.",
+        "Luis fue al teatro.",
+        "Eva le dio el vaso a Luis.",
+        "El teatro está al norte del taller.",
+        "¿Quién dio el vaso a Luis?",
+        "¿Cómo puedo llegar desde el teatro hasta el taller?",
+        "¿En qué lugar se encuentra Eva?",
+        "¿En qué lugar estaba Eva antes del teatro?",
+        "¿A quién le dio Eva el vaso?"
+      ],
+      "expected": [
+        "Eva",
+        "sur",
+        "teatro",
+        "taller",
+        "Luis"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el taller.",
+          "Eva recogió el vaso.",
+          "Eva pasó del taller al teatro.",
+          "Luis estaba en el teatro.",
+          "Eva le dio el vaso a Luis.",
+          "El teatro está al norte del taller.",
+          "Eva le entregó el vaso a Luis.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el taller.",
+          "[No FARO reply]",
+          "Antes, Eva estaba en el taller.",
+          "Luis recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el taller.",
+          "Eva recogió el vaso.",
+          "Eva pasó del taller al teatro.",
+          "Luis estaba en el teatro.",
+          "Eva le dio el vaso a Luis.",
+          "El teatro está al norte del taller.",
+          "Eva le entregó el vaso a Luis.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el taller.",
+          "Eva está en el teatro.",
+          "Antes, Eva estaba en el taller.",
+          "Luis recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 421,
+      "inputs": [
+        "Nueva historia",
+        "Eva fue al cine.",
+        "Eva recogió el vaso.",
+        "Eva fue al puerto.",
+        "Hugo fue al puerto.",
+        "Eva le dio el vaso a Hugo.",
+        "El puerto está al norte del cine.",
+        "¿A quién le dio Eva el vaso?",
+        "¿Cómo puedo llegar desde el puerto hasta el cine?",
+        "¿En qué lugar estaba Eva antes del puerto?",
+        "¿Quién dio el vaso a Hugo?",
+        "¿En qué lugar se encuentra Eva?"
+      ],
+      "expected": [
+        "Hugo",
+        "sur",
+        "cine",
+        "Eva",
+        "puerto"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el cine.",
+          "Eva recogió el vaso.",
+          "Eva pasó del cine al puerto.",
+          "Hugo estaba en el puerto.",
+          "Eva le dio el vaso a Hugo.",
+          "El puerto está al norte del cine.",
+          "Hugo recibió el vaso.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine.",
+          "Antes, Eva estaba en el cine.",
+          "Eva le entregó el vaso a Hugo.",
+          "[No FARO reply]"
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el cine.",
+          "Eva recogió el vaso.",
+          "Eva pasó del cine al puerto.",
+          "Hugo estaba en el puerto.",
+          "Eva le dio el vaso a Hugo.",
+          "El puerto está al norte del cine.",
+          "Hugo recibió el vaso.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine.",
+          "Antes, Eva estaba en el cine.",
+          "Eva le entregó el vaso a Hugo.",
+          "Eva está en el puerto."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 423,
+      "inputs": [
+        "Nueva historia",
+        "Eva fue al teatro.",
+        "Eva recogió el vaso.",
+        "Eva fue al lago.",
+        "Inés fue al lago.",
+        "Eva le dio el vaso a Inés.",
+        "El lago está al norte del teatro.",
+        "¿En qué lugar se encuentra Eva?",
+        "¿Quién dio el vaso a Inés?",
+        "¿Cómo puedo llegar desde el lago hasta el teatro?",
+        "¿A quién le dio Eva el vaso?",
+        "¿En qué lugar estaba Eva antes del lago?"
+      ],
+      "expected": [
+        "lago",
+        "Eva",
+        "sur",
+        "Inés",
+        "teatro"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el teatro.",
+          "Eva recogió el vaso.",
+          "Eva pasó del teatro al lago.",
+          "Inés estaba en el lago.",
+          "Eva le dio el vaso a Inés.",
+          "El lago está al norte del teatro.",
+          "[No FARO reply]",
+          "Eva le entregó el vaso a Inés.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el teatro.",
+          "Inés recibió el vaso.",
+          "Antes, Eva estaba en el teatro."
+        ],
+        "accepted": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Eva estaba en el teatro.",
+          "Eva recogió el vaso.",
+          "Eva pasó del teatro al lago.",
+          "Inés estaba en el lago.",
+          "Eva le dio el vaso a Inés.",
+          "El lago está al norte del teatro.",
+          "Eva está en el lago.",
+          "Eva le entregó el vaso a Inés.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el teatro.",
+          "Inés recibió el vaso.",
+          "Antes, Eva estaba en el teatro."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 425,
+      "inputs": [
+        "Nueva historia",
+        "Iván fue al museo.",
+        "Iván recogió el libro.",
+        "Iván fue al cine.",
+        "Luis fue al cine.",
+        "Iván le dio el libro a Luis.",
+        "El cine está al norte del museo.",
+        "¿En qué lugar se encuentra Iván?",
+        "¿A quién le dio Iván el libro?",
+        "¿Quién dio el libro a Luis?",
+        "¿Cómo puedo llegar desde el cine hasta el museo?",
+        "¿En qué lugar estaba Iván antes del cine?"
+      ],
+      "expected": [
+        "cine",
+        "Luis",
+        "Iván",
+        "sur",
+        "museo"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iván estaba en el museo.",
+          "Iván recogió el libro.",
+          "Iván pasó del museo al cine.",
+          "Luis estaba en el cine.",
+          "Iván le dio el libro a Luis.",
+          "El cine está al norte del museo.",
+          "[No FARO reply]",
+          "Luis recibió el libro.",
+          "Iván le entregó el libro a Luis.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el museo.",
+          "Antes, Iván estaba en el museo."
+        ],
+        "accepted": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Iván estaba en el museo.",
+          "Iván recogió el libro.",
+          "Iván pasó del museo al cine.",
+          "Luis estaba en el cine.",
+          "Iván le dio el libro a Luis.",
+          "El cine está al norte del museo.",
+          "Iván está en el cine.",
+          "Luis recibió el libro.",
+          "Iván le entregó el libro a Luis.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el museo.",
+          "Antes, Iván estaba en el museo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 427,
+      "inputs": [
+        "Nueva historia",
+        "Inés fue al museo.",
+        "Inés recogió el vaso.",
+        "Inés fue al lago.",
+        "Leo fue al lago.",
+        "Inés le dio el vaso a Leo.",
+        "El lago está al norte del museo.",
+        "¿En qué lugar se encuentra Inés?",
+        "¿Cómo puedo llegar desde el lago hasta el museo?",
+        "¿A quién le dio Inés el vaso?",
+        "¿Quién dio el vaso a Leo?",
+        "¿En qué lugar estaba Inés antes del lago?"
+      ],
+      "expected": [
+        "lago",
+        "sur",
+        "Leo",
+        "Inés",
+        "museo"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el museo.",
+          "Inés recogió el vaso.",
+          "Inés pasó del museo al lago.",
+          "Leo estaba en el lago.",
+          "Inés le dio el vaso a Leo.",
+          "El lago está al norte del museo.",
+          "[No FARO reply]",
+          "Si cada conexión se puede recorrer, andá al sur hasta el museo.",
+          "Leo recibió el vaso.",
+          "Inés le entregó el vaso a Leo.",
+          "Antes, Inés estaba en el museo."
+        ],
+        "accepted": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el museo.",
+          "Inés recogió el vaso.",
+          "Inés pasó del museo al lago.",
+          "Leo estaba en el lago.",
+          "Inés le dio el vaso a Leo.",
+          "El lago está al norte del museo.",
+          "Inés está en el lago.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el museo.",
+          "Leo recibió el vaso.",
+          "Inés le entregó el vaso a Leo.",
+          "Antes, Inés estaba en el museo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 429,
+      "inputs": [
+        "Nueva historia",
+        "Luis fue al teatro.",
+        "Luis recogió el vaso.",
+        "Luis fue al puerto.",
+        "Leo fue al puerto.",
+        "Luis le dio el vaso a Leo.",
+        "El puerto está al norte del teatro.",
+        "¿Quién dio el vaso a Leo?",
+        "¿Cómo puedo llegar desde el puerto hasta el teatro?",
+        "¿En qué lugar se encuentra Luis?",
+        "¿En qué lugar estaba Luis antes del puerto?",
+        "¿A quién le dio Luis el vaso?"
+      ],
+      "expected": [
+        "Luis",
+        "sur",
+        "puerto",
+        "teatro",
+        "Leo"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Luis estaba en el teatro.",
+          "Luis recogió el vaso.",
+          "Luis pasó del teatro al puerto.",
+          "Leo estaba en el puerto.",
+          "Luis le dio el vaso a Leo.",
+          "El puerto está al norte del teatro.",
+          "Luis le entregó el vaso a Leo.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el teatro.",
+          "[No FARO reply]",
+          "Antes, Luis estaba en el teatro.",
+          "Leo recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Luis estaba en el teatro.",
+          "Luis recogió el vaso.",
+          "Luis pasó del teatro al puerto.",
+          "Leo estaba en el puerto.",
+          "Luis le dio el vaso a Leo.",
+          "El puerto está al norte del teatro.",
+          "Luis le entregó el vaso a Leo.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el teatro.",
+          "Luis está en el puerto.",
+          "Antes, Luis estaba en el teatro.",
+          "Leo recibió el vaso."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 431,
+      "inputs": [
+        "Nueva historia",
+        "Inés fue al taller.",
+        "Inés recogió el mapa.",
+        "Inés fue al cine.",
+        "Hugo fue al cine.",
+        "Inés le dio el mapa a Hugo.",
+        "El cine está al norte del taller.",
+        "¿Cómo puedo llegar desde el cine hasta el taller?",
+        "¿En qué lugar estaba Inés antes del cine?",
+        "¿A quién le dio Inés el mapa?",
+        "¿En qué lugar se encuentra Inés?",
+        "¿Quién dio el mapa a Hugo?"
+      ],
+      "expected": [
+        "sur",
+        "taller",
+        "Hugo",
+        "cine",
+        "Inés"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el taller.",
+          "Inés recogió el mapa.",
+          "Inés pasó del taller al cine.",
+          "Hugo estaba en el cine.",
+          "Inés le dio el mapa a Hugo.",
+          "El cine está al norte del taller.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el taller.",
+          "Antes, Inés estaba en el taller.",
+          "Hugo recibió el mapa.",
+          "[No FARO reply]",
+          "Inés le entregó el mapa a Hugo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Inés estaba en el taller.",
+          "Inés recogió el mapa.",
+          "Inés pasó del taller al cine.",
+          "Hugo estaba en el cine.",
+          "Inés le dio el mapa a Hugo.",
+          "El cine está al norte del taller.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el taller.",
+          "Antes, Inés estaba en el taller.",
+          "Hugo recibió el mapa.",
+          "Inés está en el cine.",
+          "Inés le entregó el mapa a Hugo."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 433,
+      "inputs": [
+        "Nueva historia",
+        "Hugo fue al cine.",
+        "Hugo recogió el vaso.",
+        "Hugo fue al taller.",
+        "Inés fue al taller.",
+        "Hugo le dio el vaso a Inés.",
+        "El taller está al norte del cine.",
+        "¿Quién dio el vaso a Inés?",
+        "¿A quién le dio Hugo el vaso?",
+        "¿En qué lugar se encuentra Hugo?",
+        "¿En qué lugar estaba Hugo antes del taller?",
+        "¿Cómo puedo llegar desde el taller hasta el cine?"
+      ],
+      "expected": [
+        "Hugo",
+        "Inés",
+        "taller",
+        "cine",
+        "sur"
+      ],
+      "R105": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Hugo estaba en el cine.",
+          "Hugo recogió el vaso.",
+          "Hugo pasó del cine al taller.",
+          "Inés estaba en el taller.",
+          "Hugo le dio el vaso a Inés.",
+          "El taller está al norte del cine.",
+          "Hugo le entregó el vaso a Inés.",
+          "Inés recibió el vaso.",
+          "[No FARO reply]",
+          "Antes, Hugo estaba en el cine.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine."
+        ],
+        "accepted": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "R106": {
+        "replies": [
+          "Dejé atrás el relato de esta ventana.",
+          "Hugo estaba en el cine.",
+          "Hugo recogió el vaso.",
+          "Hugo pasó del cine al taller.",
+          "Inés estaba en el taller.",
+          "Hugo le dio el vaso a Inés.",
+          "El taller está al norte del cine.",
+          "Hugo le entregó el vaso a Inés.",
+          "Inés recibió el vaso.",
+          "Hugo está en el taller.",
+          "Antes, Hugo estaba en el cine.",
+          "Si cada conexión se puede recorrer, andá al sur hasta el cine."
+        ],
+        "accepted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

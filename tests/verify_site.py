@@ -28,7 +28,7 @@ for tag,a in p.elements:
         for target in (a.get(key) or '').split():assert target in ids, key+': '+target
     if tag=='img':assert 'alt' in a, 'Missing image alt'
 downloads={a['href'] for t,a in p.elements if t=='a' and 'download' in a}
-assert len(downloads)==25, 'Expected 24 PDFs and the original BMP'
+assert len(downloads)==24, 'Expected 23 PDFs and the original BMP'
 assert ';base64,' not in content, 'Unexpected embedded binary'
 assert len(content.encode()) < 204_800, 'HTML budget exceeded'
 print(f'PASS: {len(m["original_files"])} original files + {len(m["embedded_assets"])} extracted assets have exact SHA-256.')
@@ -54,6 +54,15 @@ print('PASS: robots.txt, sitemap.xml, CNAME and canonical consistently use '+ori
 
 # Every public PDF retained in this repository must be discoverable in the library.
 library = content.split('id="report-list">', 1)[1].split('</section>', 1)[0]
+current_report = (ROOT/'benchmarks/r106/index.html').read_text()
+archive_report = (ROOT/'benchmarks/r105/index.html').read_text()
+assert './benchmarks/r106/index.html' in library
+assert '../r105/index.html' in current_report
 for pdf in ROOT.rglob('*.pdf'):
-    assert './'+pdf.relative_to(ROOT).as_posix() in library, 'PDF missing from library: '+str(pdf)
+    relative = pdf.relative_to(ROOT).as_posix()
+    if relative.startswith('benchmarks/r105/'):
+        archive_text = archive_report + (ROOT/'benchmarks/r105/report.js').read_text()
+        assert pdf.name in archive_text, 'PDF missing from R105 archive: '+str(pdf)
+    else:
+        assert './'+relative in library, 'PDF missing from library: '+str(pdf)
 print('PASS: All public PDF files are discoverable in the evidence library.')

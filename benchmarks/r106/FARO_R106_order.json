@@ -1,0 +1,1922 @@
+[
+  {
+    "story": 518,
+    "original": [
+      "Greg es una rana",
+      "Greg es blanco",
+      "Bernhard es un león",
+      "Lily es un león",
+      "Bernhard es amarillo",
+      "Lily es amarillo",
+      "Julius es un león",
+      "Julius es blanco",
+      "Brian es un león",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es un león",
+      "Julius es un león",
+      "Julius es blanco",
+      "Lily es un león",
+      "Lily es amarillo",
+      "Bernhard es un león",
+      "Bernhard es amarillo",
+      "Greg es una rana",
+      "Greg es blanco",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "white",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color amarillo. También hay otras posibilidades. Los ejemplos dan blanco o amarillo."
+  },
+  {
+    "story": 816,
+    "original": [
+      "Greg es un león",
+      "Julius es un león",
+      "Greg es gris",
+      "Bernhard es un cisne",
+      "Julius es gris",
+      "Brian es un león",
+      "Bernhard es verde",
+      "Brian es verde",
+      "Lily es un león",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Lily es un león",
+      "Brian es un león",
+      "Brian es verde",
+      "Bernhard es un cisne",
+      "Bernhard es verde",
+      "Julius es un león",
+      "Julius es gris",
+      "Greg es un león",
+      "Greg es gris",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "green",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color gris. También hay otras posibilidades. Los ejemplos dan verde o gris."
+  },
+  {
+    "story": 119,
+    "original": [
+      "Bernhard es una rana",
+      "Greg es un cisne",
+      "Greg es amarillo",
+      "Julius es una rana",
+      "Julius es blanco",
+      "Brian es una rana",
+      "Bernhard es gris",
+      "Brian es gris",
+      "Lily es una rana",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Lily es una rana",
+      "Brian es una rana",
+      "Brian es gris",
+      "Julius es una rana",
+      "Julius es blanco",
+      "Greg es un cisne",
+      "Greg es amarillo",
+      "Bernhard es una rana",
+      "Bernhard es gris",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "gray",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color gris. También hay otras posibilidades. Los ejemplos dan gris o blanco."
+  },
+  {
+    "story": 610,
+    "original": [
+      "Greg es un león",
+      "Julius es un león",
+      "Lily es un león",
+      "Lily es verde",
+      "Greg es verde",
+      "Brian es un león",
+      "Bernhard es un león",
+      "Brian es amarillo",
+      "Julius es amarillo",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Bernhard es un león",
+      "Brian es un león",
+      "Brian es amarillo",
+      "Lily es un león",
+      "Lily es verde",
+      "Julius es un león",
+      "Julius es amarillo",
+      "Greg es un león",
+      "Greg es verde",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "yellow",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color verde. También hay otras posibilidades. Los ejemplos dan amarillo o verde."
+  },
+  {
+    "story": 950,
+    "original": [
+      "Brian es un rinoceronte",
+      "Lily es un rinoceronte",
+      "Brian es verde",
+      "Greg es una rana",
+      "Julius es un rinoceronte",
+      "Greg es verde",
+      "Lily es amarillo",
+      "Bernhard es un rinoceronte",
+      "Bernhard es gris",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Bernhard es un rinoceronte",
+      "Bernhard es gris",
+      "Julius es un rinoceronte",
+      "Greg es una rana",
+      "Greg es verde",
+      "Lily es un rinoceronte",
+      "Lily es amarillo",
+      "Brian es un rinoceronte",
+      "Brian es verde",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "gray",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Brian, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color verde. También hay otras posibilidades. Los ejemplos dan gris, amarillo o verde."
+  },
+  {
+    "story": 857,
+    "original": [
+      "Julius es un cisne",
+      "Greg es un cisne",
+      "Lily es un rinoceronte",
+      "Bernhard es un cisne",
+      "Bernhard es blanco",
+      "Greg es blanco",
+      "Lily es gris",
+      "Brian es un cisne",
+      "Brian es verde",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Brian es un cisne",
+      "Brian es verde",
+      "Bernhard es un cisne",
+      "Bernhard es blanco",
+      "Lily es un rinoceronte",
+      "Lily es gris",
+      "Greg es un cisne",
+      "Greg es blanco",
+      "Julius es un cisne",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "green",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color blanco. También hay otras posibilidades. Los ejemplos dan verde o blanco."
+  },
+  {
+    "story": 343,
+    "original": [
+      "Greg es un rinoceronte",
+      "Julius es un rinoceronte",
+      "Bernhard es un rinoceronte",
+      "Greg es gris",
+      "Lily es un rinoceronte",
+      "Julius es verde",
+      "Bernhard es verde",
+      "Lily es verde",
+      "Brian es un rinoceronte",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es un rinoceronte",
+      "Lily es un rinoceronte",
+      "Lily es verde",
+      "Bernhard es un rinoceronte",
+      "Bernhard es verde",
+      "Julius es un rinoceronte",
+      "Julius es verde",
+      "Greg es un rinoceronte",
+      "Greg es gris",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "green",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color gris. También hay otras posibilidades. Los ejemplos dan verde o gris."
+  },
+  {
+    "story": 524,
+    "original": [
+      "Lily es un león",
+      "Lily es verde",
+      "Greg es una rana",
+      "Greg es verde",
+      "Julius es una rana",
+      "Bernhard es una rana",
+      "Bernhard es amarillo",
+      "Julius es amarillo",
+      "Brian es una rana",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es una rana",
+      "Bernhard es una rana",
+      "Bernhard es amarillo",
+      "Julius es una rana",
+      "Julius es amarillo",
+      "Greg es una rana",
+      "Greg es verde",
+      "Lily es un león",
+      "Lily es verde",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "yellow",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color verde. También hay otras posibilidades. Los ejemplos dan amarillo o verde."
+  },
+  {
+    "story": 231,
+    "original": [
+      "Greg es una rana",
+      "Lily es una rana",
+      "Brian es una rana",
+      "Bernhard es un cisne",
+      "Bernhard es amarillo",
+      "Brian es blanco",
+      "Julius es una rana",
+      "Lily es amarillo",
+      "Julius es amarillo",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Julius es una rana",
+      "Julius es amarillo",
+      "Bernhard es un cisne",
+      "Bernhard es amarillo",
+      "Brian es una rana",
+      "Brian es blanco",
+      "Lily es una rana",
+      "Lily es amarillo",
+      "Greg es una rana",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "yellow",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color amarillo. También hay otras posibilidades. Los ejemplos dan amarillo o blanco."
+  },
+  {
+    "story": 198,
+    "original": [
+      "Brian es un rinoceronte",
+      "Brian es verde",
+      "Lily es un rinoceronte",
+      "Greg es un rinoceronte",
+      "Greg es blanco",
+      "Bernhard es un rinoceronte",
+      "Lily es amarillo",
+      "Julius es un león",
+      "Julius es verde",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Julius es un león",
+      "Julius es verde",
+      "Bernhard es un rinoceronte",
+      "Greg es un rinoceronte",
+      "Greg es blanco",
+      "Lily es un rinoceronte",
+      "Lily es amarillo",
+      "Brian es un rinoceronte",
+      "Brian es verde",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "white",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Brian, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color verde. También hay otras posibilidades. Los ejemplos dan blanco, amarillo o verde."
+  },
+  {
+    "story": 456,
+    "original": [
+      "Julius es un rinoceronte",
+      "Brian es un rinoceronte",
+      "Lily es un león",
+      "Greg es un rinoceronte",
+      "Julius es amarillo",
+      "Bernhard es un rinoceronte",
+      "Greg es blanco",
+      "Lily es gris",
+      "Brian es blanco",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Bernhard es un rinoceronte",
+      "Greg es un rinoceronte",
+      "Greg es blanco",
+      "Lily es un león",
+      "Lily es gris",
+      "Brian es un rinoceronte",
+      "Brian es blanco",
+      "Julius es un rinoceronte",
+      "Julius es amarillo",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "white",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color amarillo. También hay otras posibilidades. Los ejemplos dan blanco o amarillo."
+  },
+  {
+    "story": 242,
+    "original": [
+      "Lily es una rana",
+      "Bernhard es una rana",
+      "Greg es una rana",
+      "Greg es blanco",
+      "Julius es una rana",
+      "Bernhard es amarillo",
+      "Brian es una rana",
+      "Lily es verde",
+      "Julius es verde",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es una rana",
+      "Julius es una rana",
+      "Julius es verde",
+      "Greg es una rana",
+      "Greg es blanco",
+      "Bernhard es una rana",
+      "Bernhard es amarillo",
+      "Lily es una rana",
+      "Lily es verde",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "green",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color verde. También hay otras posibilidades. Los ejemplos dan verde, blanco o amarillo."
+  },
+  {
+    "story": 267,
+    "original": [
+      "Julius es un cisne",
+      "Lily es un cisne",
+      "Lily es blanco",
+      "Julius es blanco",
+      "Greg es un rinoceronte",
+      "Greg es verde",
+      "Bernhard es un cisne",
+      "Bernhard es amarillo",
+      "Brian es un cisne",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es un cisne",
+      "Bernhard es un cisne",
+      "Bernhard es amarillo",
+      "Greg es un rinoceronte",
+      "Greg es verde",
+      "Lily es un cisne",
+      "Lily es blanco",
+      "Julius es un cisne",
+      "Julius es blanco",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "yellow",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color blanco. También hay otras posibilidades. Los ejemplos dan amarillo o blanco."
+  },
+  {
+    "story": 161,
+    "original": [
+      "Greg es un cisne",
+      "Bernhard es una rana",
+      "Julius es una rana",
+      "Julius es verde",
+      "Bernhard es verde",
+      "Brian es una rana",
+      "Lily es una rana",
+      "Greg es blanco",
+      "Brian es amarillo",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Lily es una rana",
+      "Brian es una rana",
+      "Brian es amarillo",
+      "Julius es una rana",
+      "Julius es verde",
+      "Bernhard es una rana",
+      "Bernhard es verde",
+      "Greg es un cisne",
+      "Greg es blanco",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "yellow",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color verde. También hay otras posibilidades. Los ejemplos dan amarillo o verde."
+  },
+  {
+    "story": 323,
+    "original": [
+      "Greg es un león",
+      "Lily es un león",
+      "Greg es amarillo",
+      "Lily es amarillo",
+      "Julius es un cisne",
+      "Julius es amarillo",
+      "Brian es un león",
+      "Brian es verde",
+      "Bernhard es un león",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Bernhard es un león",
+      "Brian es un león",
+      "Brian es verde",
+      "Julius es un cisne",
+      "Julius es amarillo",
+      "Lily es un león",
+      "Lily es amarillo",
+      "Greg es un león",
+      "Greg es amarillo",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "green",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color amarillo. También hay otras posibilidades. Los ejemplos dan verde o amarillo."
+  },
+  {
+    "story": 314,
+    "original": [
+      "Bernhard es una rana",
+      "Brian es una rana",
+      "Greg es una rana",
+      "Lily es un rinoceronte",
+      "Greg es gris",
+      "Julius es una rana",
+      "Bernhard es blanco",
+      "Lily es blanco",
+      "Brian es blanco",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es una rana",
+      "Lily es un rinoceronte",
+      "Lily es blanco",
+      "Greg es una rana",
+      "Greg es gris",
+      "Brian es una rana",
+      "Brian es blanco",
+      "Bernhard es una rana",
+      "Bernhard es blanco",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "gray",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color blanco. También hay otras posibilidades. Los ejemplos dan gris o blanco."
+  },
+  {
+    "story": 193,
+    "original": [
+      "Julius es un cisne",
+      "Bernhard es un cisne",
+      "Lily es un león",
+      "Greg es un cisne",
+      "Julius es blanco",
+      "Bernhard es blanco",
+      "Lily es blanco",
+      "Brian es un cisne",
+      "Greg es verde",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es un cisne",
+      "Greg es un cisne",
+      "Greg es verde",
+      "Lily es un león",
+      "Lily es blanco",
+      "Bernhard es un cisne",
+      "Bernhard es blanco",
+      "Julius es un cisne",
+      "Julius es blanco",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "green",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color blanco. También hay otras posibilidades. Los ejemplos dan verde o blanco."
+  },
+  {
+    "story": 827,
+    "original": [
+      "Julius es un león",
+      "Brian es un rinoceronte",
+      "Lily es un león",
+      "Lily es amarillo",
+      "Greg es un león",
+      "Bernhard es un león",
+      "Julius es gris",
+      "Bernhard es gris",
+      "Brian es amarillo",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Bernhard es un león",
+      "Bernhard es gris",
+      "Greg es un león",
+      "Lily es un león",
+      "Lily es amarillo",
+      "Brian es un rinoceronte",
+      "Brian es amarillo",
+      "Julius es un león",
+      "Julius es gris",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "gray",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color gris. También hay otras posibilidades. Los ejemplos dan gris o amarillo."
+  },
+  {
+    "story": 477,
+    "original": [
+      "Lily es un rinoceronte",
+      "Julius es un rinoceronte",
+      "Lily es verde",
+      "Greg es un rinoceronte",
+      "Brian es un cisne",
+      "Greg es gris",
+      "Bernhard es un rinoceronte",
+      "Bernhard es verde",
+      "Brian es gris",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Bernhard es un rinoceronte",
+      "Bernhard es verde",
+      "Brian es un cisne",
+      "Brian es gris",
+      "Greg es un rinoceronte",
+      "Greg es gris",
+      "Julius es un rinoceronte",
+      "Lily es un rinoceronte",
+      "Lily es verde",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "green",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color verde. También hay otras posibilidades. Los ejemplos dan verde o gris."
+  },
+  {
+    "story": 249,
+    "original": [
+      "Brian es un león",
+      "Bernhard es un cisne",
+      "Greg es un cisne",
+      "Bernhard es blanco",
+      "Brian es amarillo",
+      "Greg es blanco",
+      "Lily es un cisne",
+      "Julius es un cisne",
+      "Julius es gris",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Julius es un cisne",
+      "Julius es gris",
+      "Lily es un cisne",
+      "Greg es un cisne",
+      "Greg es blanco",
+      "Bernhard es un cisne",
+      "Bernhard es blanco",
+      "Brian es un león",
+      "Brian es amarillo",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "gray",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color blanco. También hay otras posibilidades. Los ejemplos dan gris o blanco."
+  },
+  {
+    "story": 15,
+    "original": [
+      "Bernhard es un rinoceronte",
+      "Bernhard es gris",
+      "Brian es un rinoceronte",
+      "Brian es blanco",
+      "Lily es un rinoceronte",
+      "Greg es una rana",
+      "Greg es verde",
+      "Julius es un rinoceronte",
+      "Julius es amarillo",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Julius es un rinoceronte",
+      "Julius es amarillo",
+      "Greg es una rana",
+      "Greg es verde",
+      "Lily es un rinoceronte",
+      "Brian es un rinoceronte",
+      "Brian es blanco",
+      "Bernhard es un rinoceronte",
+      "Bernhard es gris",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "yellow",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color gris. También hay otras posibilidades. Los ejemplos dan amarillo, blanco o gris."
+  },
+  {
+    "story": 285,
+    "original": [
+      "Greg es una rana",
+      "Greg es amarillo",
+      "Lily es una rana",
+      "Lily es blanco",
+      "Brian es un cisne",
+      "Brian es gris",
+      "Julius es una rana",
+      "Bernhard es una rana",
+      "Bernhard es verde",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Bernhard es una rana",
+      "Bernhard es verde",
+      "Julius es una rana",
+      "Brian es un cisne",
+      "Brian es gris",
+      "Lily es una rana",
+      "Lily es blanco",
+      "Greg es una rana",
+      "Greg es amarillo",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "green",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color amarillo. También hay otras posibilidades. Los ejemplos dan verde, blanco o amarillo."
+  },
+  {
+    "story": 642,
+    "original": [
+      "Bernhard es un león",
+      "Bernhard es blanco",
+      "Brian es un cisne",
+      "Greg es un cisne",
+      "Greg es verde",
+      "Lily es un cisne",
+      "Brian es verde",
+      "Julius es un cisne",
+      "Lily es amarillo",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es un cisne",
+      "Lily es un cisne",
+      "Lily es amarillo",
+      "Greg es un cisne",
+      "Greg es verde",
+      "Brian es un cisne",
+      "Brian es verde",
+      "Bernhard es un león",
+      "Bernhard es blanco",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "yellow",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Brian, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color verde. También hay otras posibilidades. Los ejemplos dan amarillo o verde."
+  },
+  {
+    "story": 416,
+    "original": [
+      "Greg es un león",
+      "Greg es gris",
+      "Bernhard es una rana",
+      "Brian es una rana",
+      "Bernhard es gris",
+      "Julius es una rana",
+      "Lily es una rana",
+      "Brian es blanco",
+      "Julius es blanco",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Lily es una rana",
+      "Julius es una rana",
+      "Julius es blanco",
+      "Brian es una rana",
+      "Brian es blanco",
+      "Bernhard es una rana",
+      "Bernhard es gris",
+      "Greg es un león",
+      "Greg es gris",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "white",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color gris. También hay otras posibilidades. Los ejemplos dan blanco o gris."
+  },
+  {
+    "story": 123,
+    "original": [
+      "Brian es una rana",
+      "Lily es una rana",
+      "Brian es verde",
+      "Greg es una rana",
+      "Bernhard es una rana",
+      "Lily es amarillo",
+      "Julius es una rana",
+      "Julius es blanco",
+      "Greg es blanco",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Julius es una rana",
+      "Julius es blanco",
+      "Bernhard es una rana",
+      "Greg es una rana",
+      "Greg es blanco",
+      "Lily es una rana",
+      "Lily es amarillo",
+      "Brian es una rana",
+      "Brian es verde",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "white",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Brian, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color verde. También hay otras posibilidades. Los ejemplos dan blanco, amarillo o verde."
+  },
+  {
+    "story": 253,
+    "original": [
+      "Julius es un cisne",
+      "Lily es un rinoceronte",
+      "Bernhard es un cisne",
+      "Brian es un cisne",
+      "Lily es gris",
+      "Julius es gris",
+      "Greg es un cisne",
+      "Brian es verde",
+      "Bernhard es verde",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Greg es un cisne",
+      "Brian es un cisne",
+      "Brian es verde",
+      "Bernhard es un cisne",
+      "Bernhard es verde",
+      "Lily es un rinoceronte",
+      "Lily es gris",
+      "Julius es un cisne",
+      "Julius es gris",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "green",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color gris. También hay otras posibilidades. Los ejemplos dan verde o gris."
+  },
+  {
+    "story": 822,
+    "original": [
+      "Greg es un cisne",
+      "Bernhard es un cisne",
+      "Bernhard es verde",
+      "Brian es un cisne",
+      "Brian es blanco",
+      "Julius es un rinoceronte",
+      "Julius es gris",
+      "Greg es blanco",
+      "Lily es un cisne",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Lily es un cisne",
+      "Julius es un rinoceronte",
+      "Julius es gris",
+      "Brian es un cisne",
+      "Brian es blanco",
+      "Bernhard es un cisne",
+      "Bernhard es verde",
+      "Greg es un cisne",
+      "Greg es blanco",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "white",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color blanco. También hay otras posibilidades. Los ejemplos dan blanco o verde."
+  },
+  {
+    "story": 382,
+    "original": [
+      "Bernhard es una rana",
+      "Brian es una rana",
+      "Greg es un cisne",
+      "Bernhard es verde",
+      "Julius es una rana",
+      "Greg es amarillo",
+      "Lily es una rana",
+      "Julius es blanco",
+      "Brian es blanco",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Lily es una rana",
+      "Julius es una rana",
+      "Julius es blanco",
+      "Greg es un cisne",
+      "Greg es amarillo",
+      "Brian es una rana",
+      "Brian es blanco",
+      "Bernhard es una rana",
+      "Bernhard es verde",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "white",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color verde. También hay otras posibilidades. Los ejemplos dan blanco o verde."
+  },
+  {
+    "story": 635,
+    "original": [
+      "Julius es un cisne",
+      "Lily es un cisne",
+      "Brian es un rinoceronte",
+      "Bernhard es un cisne",
+      "Julius es amarillo",
+      "Lily es amarillo",
+      "Greg es un cisne",
+      "Greg es blanco",
+      "Brian es gris",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Greg es un cisne",
+      "Greg es blanco",
+      "Bernhard es un cisne",
+      "Brian es un rinoceronte",
+      "Brian es gris",
+      "Lily es un cisne",
+      "Lily es amarillo",
+      "Julius es un cisne",
+      "Julius es amarillo",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "white",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color amarillo. También hay otras posibilidades. Los ejemplos dan blanco o amarillo."
+  },
+  {
+    "story": 664,
+    "original": [
+      "Lily es un cisne",
+      "Greg es un cisne",
+      "Lily es blanco",
+      "Julius es un león",
+      "Greg es blanco",
+      "Bernhard es un cisne",
+      "Julius es amarillo",
+      "Brian es un cisne",
+      "Bernhard es verde",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es un cisne",
+      "Bernhard es un cisne",
+      "Bernhard es verde",
+      "Julius es un león",
+      "Julius es amarillo",
+      "Greg es un cisne",
+      "Greg es blanco",
+      "Lily es un cisne",
+      "Lily es blanco",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "green",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color blanco. También hay otras posibilidades. Los ejemplos dan verde o blanco."
+  },
+  {
+    "story": 821,
+    "original": [
+      "Brian es un cisne",
+      "Julius es un cisne",
+      "Bernhard es un león",
+      "Bernhard es blanco",
+      "Brian es blanco",
+      "Julius es blanco",
+      "Lily es un cisne",
+      "Greg es un cisne",
+      "Lily es verde",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Greg es un cisne",
+      "Lily es un cisne",
+      "Lily es verde",
+      "Bernhard es un león",
+      "Bernhard es blanco",
+      "Julius es un cisne",
+      "Julius es blanco",
+      "Brian es un cisne",
+      "Brian es blanco",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "green",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Brian, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color blanco. También hay otras posibilidades. Los ejemplos dan verde o blanco."
+  },
+  {
+    "story": 643,
+    "original": [
+      "Lily es una rana",
+      "Brian es una rana",
+      "Greg es una rana",
+      "Lily es amarillo",
+      "Julius es una rana",
+      "Brian es gris",
+      "Julius es gris",
+      "Greg es gris",
+      "Bernhard es una rana",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Bernhard es una rana",
+      "Julius es una rana",
+      "Julius es gris",
+      "Greg es una rana",
+      "Greg es gris",
+      "Brian es una rana",
+      "Brian es gris",
+      "Lily es una rana",
+      "Lily es amarillo",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "gray",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color amarillo. También hay otras posibilidades. Los ejemplos dan gris o amarillo."
+  },
+  {
+    "story": 3,
+    "original": [
+      "Bernhard es un rinoceronte",
+      "Brian es un rinoceronte",
+      "Bernhard es blanco",
+      "Brian es blanco",
+      "Lily es un león",
+      "Lily es amarillo",
+      "Greg es un rinoceronte",
+      "Greg es verde",
+      "Julius es un rinoceronte",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es un rinoceronte",
+      "Greg es un rinoceronte",
+      "Greg es verde",
+      "Lily es un león",
+      "Lily es amarillo",
+      "Brian es un rinoceronte",
+      "Brian es blanco",
+      "Bernhard es un rinoceronte",
+      "Bernhard es blanco",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "green",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color blanco. También hay otras posibilidades. Los ejemplos dan verde o blanco."
+  },
+  {
+    "story": 920,
+    "original": [
+      "Lily es un león",
+      "Julius es un león",
+      "Lily es amarillo",
+      "Brian es un león",
+      "Brian es verde",
+      "Greg es un león",
+      "Greg es gris",
+      "Julius es gris",
+      "Bernhard es un león",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Bernhard es un león",
+      "Greg es un león",
+      "Greg es gris",
+      "Brian es un león",
+      "Brian es verde",
+      "Julius es un león",
+      "Julius es gris",
+      "Lily es un león",
+      "Lily es amarillo",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "gray",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color amarillo. También hay otras posibilidades. Los ejemplos dan gris, verde o amarillo."
+  },
+  {
+    "story": 669,
+    "original": [
+      "Lily es un león",
+      "Brian es un león",
+      "Lily es gris",
+      "Greg es un león",
+      "Brian es blanco",
+      "Bernhard es una rana",
+      "Bernhard es gris",
+      "Greg es blanco",
+      "Julius es un león",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es un león",
+      "Bernhard es una rana",
+      "Bernhard es gris",
+      "Greg es un león",
+      "Greg es blanco",
+      "Brian es un león",
+      "Brian es blanco",
+      "Lily es un león",
+      "Lily es gris",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "white",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color gris. También hay otras posibilidades. Los ejemplos dan blanco o gris."
+  },
+  {
+    "story": 862,
+    "original": [
+      "Lily es una rana",
+      "Julius es un león",
+      "Lily es gris",
+      "Julius es verde",
+      "Brian es una rana",
+      "Brian es amarillo",
+      "Greg es una rana",
+      "Greg es gris",
+      "Bernhard es una rana",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Bernhard es una rana",
+      "Greg es una rana",
+      "Greg es gris",
+      "Brian es una rana",
+      "Brian es amarillo",
+      "Julius es un león",
+      "Julius es verde",
+      "Lily es una rana",
+      "Lily es gris",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "gray",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color gris. También hay otras posibilidades. Los ejemplos dan gris o amarillo."
+  },
+  {
+    "story": 565,
+    "original": [
+      "Brian es un león",
+      "Lily es un león",
+      "Bernhard es un león",
+      "Lily es blanco",
+      "Greg es un león",
+      "Bernhard es amarillo",
+      "Greg es amarillo",
+      "Brian es amarillo",
+      "Julius es un león",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es un león",
+      "Greg es un león",
+      "Greg es amarillo",
+      "Bernhard es un león",
+      "Bernhard es amarillo",
+      "Lily es un león",
+      "Lily es blanco",
+      "Brian es un león",
+      "Brian es amarillo",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "yellow",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Brian, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color amarillo. También hay otras posibilidades. Los ejemplos dan amarillo o blanco."
+  },
+  {
+    "story": 503,
+    "original": [
+      "Brian es una rana",
+      "Bernhard es un rinoceronte",
+      "Bernhard es amarillo",
+      "Greg es un rinoceronte",
+      "Greg es amarillo",
+      "Brian es gris",
+      "Lily es un rinoceronte",
+      "Lily es verde",
+      "Julius es un rinoceronte",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es un rinoceronte",
+      "Lily es un rinoceronte",
+      "Lily es verde",
+      "Greg es un rinoceronte",
+      "Greg es amarillo",
+      "Bernhard es un rinoceronte",
+      "Bernhard es amarillo",
+      "Brian es una rana",
+      "Brian es gris",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "green",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color amarillo. También hay otras posibilidades. Los ejemplos dan verde o amarillo."
+  },
+  {
+    "story": 840,
+    "original": [
+      "Julius es un cisne",
+      "Lily es un león",
+      "Greg es un león",
+      "Greg es gris",
+      "Julius es gris",
+      "Lily es gris",
+      "Bernhard es un león",
+      "Brian es un león",
+      "Brian es blanco",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Brian es un león",
+      "Brian es blanco",
+      "Bernhard es un león",
+      "Greg es un león",
+      "Greg es gris",
+      "Lily es un león",
+      "Lily es gris",
+      "Julius es un cisne",
+      "Julius es gris",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "white",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color gris. También hay otras posibilidades. Los ejemplos dan blanco o gris."
+  },
+  {
+    "story": 92,
+    "original": [
+      "Bernhard es una rana",
+      "Brian es una rana",
+      "Greg es un rinoceronte",
+      "Brian es amarillo",
+      "Lily es una rana",
+      "Greg es amarillo",
+      "Lily es gris",
+      "Bernhard es gris",
+      "Julius es una rana",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es una rana",
+      "Lily es una rana",
+      "Lily es gris",
+      "Greg es un rinoceronte",
+      "Greg es amarillo",
+      "Brian es una rana",
+      "Brian es amarillo",
+      "Bernhard es una rana",
+      "Bernhard es gris",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "gray",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color gris. También hay otras posibilidades. Los ejemplos dan gris o amarillo."
+  },
+  {
+    "story": 654,
+    "original": [
+      "Lily es un rinoceronte",
+      "Lily es gris",
+      "Greg es un rinoceronte",
+      "Greg es gris",
+      "Bernhard es un cisne",
+      "Bernhard es amarillo",
+      "Brian es un rinoceronte",
+      "Brian es verde",
+      "Julius es un rinoceronte",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es un rinoceronte",
+      "Brian es un rinoceronte",
+      "Brian es verde",
+      "Bernhard es un cisne",
+      "Bernhard es amarillo",
+      "Greg es un rinoceronte",
+      "Greg es gris",
+      "Lily es un rinoceronte",
+      "Lily es gris",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "green",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color gris. También hay otras posibilidades. Los ejemplos dan verde o gris."
+  },
+  {
+    "story": 747,
+    "original": [
+      "Julius es un cisne",
+      "Greg es una rana",
+      "Bernhard es un cisne",
+      "Greg es blanco",
+      "Julius es amarillo",
+      "Lily es un cisne",
+      "Bernhard es verde",
+      "Lily es verde",
+      "Brian es un cisne",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es un cisne",
+      "Lily es un cisne",
+      "Lily es verde",
+      "Bernhard es un cisne",
+      "Bernhard es verde",
+      "Greg es una rana",
+      "Greg es blanco",
+      "Julius es un cisne",
+      "Julius es amarillo",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "green",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color amarillo. También hay otras posibilidades. Los ejemplos dan verde o amarillo."
+  },
+  {
+    "story": 310,
+    "original": [
+      "Lily es un rinoceronte",
+      "Lily es verde",
+      "Brian es un rinoceronte",
+      "Julius es un cisne",
+      "Greg es un rinoceronte",
+      "Bernhard es un rinoceronte",
+      "Bernhard es amarillo",
+      "Julius es amarillo",
+      "Greg es amarillo",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Bernhard es un rinoceronte",
+      "Bernhard es amarillo",
+      "Greg es un rinoceronte",
+      "Greg es amarillo",
+      "Julius es un cisne",
+      "Julius es amarillo",
+      "Brian es un rinoceronte",
+      "Lily es un rinoceronte",
+      "Lily es verde",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "yellow",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color verde. También hay otras posibilidades. Los ejemplos dan amarillo o verde."
+  },
+  {
+    "story": 215,
+    "original": [
+      "Bernhard es un cisne",
+      "Greg es un cisne",
+      "Lily es un león",
+      "Julius es un cisne",
+      "Bernhard es blanco",
+      "Lily es gris",
+      "Julius es blanco",
+      "Brian es un cisne",
+      "Greg es amarillo",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es un cisne",
+      "Julius es un cisne",
+      "Julius es blanco",
+      "Lily es un león",
+      "Lily es gris",
+      "Greg es un cisne",
+      "Greg es amarillo",
+      "Bernhard es un cisne",
+      "Bernhard es blanco",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "white",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color blanco. También hay otras posibilidades. Los ejemplos dan blanco o amarillo."
+  },
+  {
+    "story": 433,
+    "original": [
+      "Lily es un cisne",
+      "Lily es verde",
+      "Julius es un rinoceronte",
+      "Bernhard es un rinoceronte",
+      "Bernhard es blanco",
+      "Greg es un rinoceronte",
+      "Brian es un rinoceronte",
+      "Brian es amarillo",
+      "Julius es amarillo",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Brian es un rinoceronte",
+      "Brian es amarillo",
+      "Greg es un rinoceronte",
+      "Bernhard es un rinoceronte",
+      "Bernhard es blanco",
+      "Julius es un rinoceronte",
+      "Julius es amarillo",
+      "Lily es un cisne",
+      "Lily es verde",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "yellow",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color amarillo. También hay otras posibilidades. Los ejemplos dan amarillo o blanco."
+  },
+  {
+    "story": 958,
+    "original": [
+      "Lily es un rinoceronte",
+      "Greg es una rana",
+      "Greg es blanco",
+      "Brian es un rinoceronte",
+      "Lily es blanco",
+      "Brian es blanco",
+      "Julius es un rinoceronte",
+      "Bernhard es un rinoceronte",
+      "Bernhard es amarillo",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Bernhard es un rinoceronte",
+      "Bernhard es amarillo",
+      "Julius es un rinoceronte",
+      "Brian es un rinoceronte",
+      "Brian es blanco",
+      "Greg es una rana",
+      "Greg es blanco",
+      "Lily es un rinoceronte",
+      "Lily es blanco",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "yellow",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color blanco. También hay otras posibilidades. Los ejemplos dan amarillo o blanco."
+  },
+  {
+    "story": 26,
+    "original": [
+      "Brian es un cisne",
+      "Greg es un cisne",
+      "Julius es un cisne",
+      "Greg es gris",
+      "Julius es gris",
+      "Bernhard es un león",
+      "Lily es un cisne",
+      "Bernhard es verde",
+      "Brian es blanco",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Lily es un cisne",
+      "Bernhard es un león",
+      "Bernhard es verde",
+      "Julius es un cisne",
+      "Julius es gris",
+      "Greg es un cisne",
+      "Greg es gris",
+      "Brian es un cisne",
+      "Brian es blanco",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "gray",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Brian, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color blanco. También hay otras posibilidades. Los ejemplos dan gris o blanco."
+  },
+  {
+    "story": 969,
+    "original": [
+      "Julius es una rana",
+      "Brian es una rana",
+      "Brian es blanco",
+      "Greg es un rinoceronte",
+      "Bernhard es una rana",
+      "Lily es una rana",
+      "Julius es gris",
+      "Greg es blanco",
+      "Bernhard es gris",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Lily es una rana",
+      "Bernhard es una rana",
+      "Bernhard es gris",
+      "Greg es un rinoceronte",
+      "Greg es blanco",
+      "Brian es una rana",
+      "Brian es blanco",
+      "Julius es una rana",
+      "Julius es gris",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "gray",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color gris. También hay otras posibilidades. Los ejemplos dan gris o blanco."
+  },
+  {
+    "story": 4,
+    "original": [
+      "Greg es una rana",
+      "Bernhard es un cisne",
+      "Julius es una rana",
+      "Bernhard es blanco",
+      "Julius es verde",
+      "Lily es una rana",
+      "Brian es una rana",
+      "Lily es gris",
+      "Brian es gris",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Brian es una rana",
+      "Brian es gris",
+      "Lily es una rana",
+      "Lily es gris",
+      "Julius es una rana",
+      "Julius es verde",
+      "Bernhard es un cisne",
+      "Bernhard es blanco",
+      "Greg es una rana",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "gray",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color verde. También hay otras posibilidades. Los ejemplos dan gris o verde."
+  },
+  {
+    "story": 279,
+    "original": [
+      "Bernhard es un león",
+      "Julius es un león",
+      "Lily es un león",
+      "Brian es un rinoceronte",
+      "Julius es gris",
+      "Bernhard es gris",
+      "Brian es blanco",
+      "Greg es un león",
+      "Lily es blanco",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Greg es un león",
+      "Brian es un rinoceronte",
+      "Brian es blanco",
+      "Lily es un león",
+      "Lily es blanco",
+      "Julius es un león",
+      "Julius es gris",
+      "Bernhard es un león",
+      "Bernhard es gris",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "white",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color gris. También hay otras posibilidades. Los ejemplos dan blanco o gris."
+  },
+  {
+    "story": 248,
+    "original": [
+      "Bernhard es un león",
+      "Bernhard es blanco",
+      "Julius es un león",
+      "Lily es un cisne",
+      "Julius es verde",
+      "Greg es un león",
+      "Brian es un león",
+      "Brian es blanco",
+      "Lily es blanco",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Brian es un león",
+      "Brian es blanco",
+      "Greg es un león",
+      "Lily es un cisne",
+      "Lily es blanco",
+      "Julius es un león",
+      "Julius es verde",
+      "Bernhard es un león",
+      "Bernhard es blanco",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "white",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color blanco. También hay otras posibilidades. Los ejemplos dan blanco o verde."
+  },
+  {
+    "story": 226,
+    "original": [
+      "Julius es una rana",
+      "Julius es verde",
+      "Lily es una rana",
+      "Brian es un cisne",
+      "Bernhard es una rana",
+      "Bernhard es blanco",
+      "Greg es una rana",
+      "Greg es gris",
+      "Brian es blanco",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Greg es una rana",
+      "Greg es gris",
+      "Bernhard es una rana",
+      "Bernhard es blanco",
+      "Brian es un cisne",
+      "Brian es blanco",
+      "Lily es una rana",
+      "Julius es una rana",
+      "Julius es verde",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "gray",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color verde. También hay otras posibilidades. Los ejemplos dan gris, blanco o verde."
+  },
+  {
+    "story": 626,
+    "original": [
+      "Bernhard es un cisne",
+      "Bernhard es amarillo",
+      "Lily es un cisne",
+      "Lily es blanco",
+      "Greg es un cisne",
+      "Julius es un cisne",
+      "Julius es blanco",
+      "Brian es un rinoceronte",
+      "Brian es amarillo",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Brian es un rinoceronte",
+      "Brian es amarillo",
+      "Julius es un cisne",
+      "Julius es blanco",
+      "Greg es un cisne",
+      "Lily es un cisne",
+      "Lily es blanco",
+      "Bernhard es un cisne",
+      "Bernhard es amarillo",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "white",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color amarillo. También hay otras posibilidades. Los ejemplos dan blanco o amarillo."
+  },
+  {
+    "story": 442,
+    "original": [
+      "Brian es una rana",
+      "Julius es una rana",
+      "Brian es amarillo",
+      "Julius es amarillo",
+      "Greg es un león",
+      "Bernhard es una rana",
+      "Lily es una rana",
+      "Lily es blanco",
+      "Greg es verde",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Lily es una rana",
+      "Lily es blanco",
+      "Bernhard es una rana",
+      "Greg es un león",
+      "Greg es verde",
+      "Julius es una rana",
+      "Julius es amarillo",
+      "Brian es una rana",
+      "Brian es amarillo",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "white",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Brian, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color amarillo. También hay otras posibilidades. Los ejemplos dan blanco o amarillo."
+  },
+  {
+    "story": 393,
+    "original": [
+      "Greg es un león",
+      "Bernhard es un león",
+      "Julius es un león",
+      "Greg es amarillo",
+      "Julius es amarillo",
+      "Lily es un león",
+      "Brian es un cisne",
+      "Bernhard es gris",
+      "Brian es amarillo",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Brian es un cisne",
+      "Brian es amarillo",
+      "Lily es un león",
+      "Julius es un león",
+      "Julius es amarillo",
+      "Bernhard es un león",
+      "Bernhard es gris",
+      "Greg es un león",
+      "Greg es amarillo",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "yellow",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color amarillo. También hay otras posibilidades. Los ejemplos dan amarillo o gris."
+  },
+  {
+    "story": 573,
+    "original": [
+      "Greg es un león",
+      "Lily es un león",
+      "Lily es amarillo",
+      "Julius es un león",
+      "Brian es un león",
+      "Greg es gris",
+      "Julius es gris",
+      "Bernhard es una rana",
+      "Bernhard es blanco",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Bernhard es una rana",
+      "Bernhard es blanco",
+      "Brian es un león",
+      "Julius es un león",
+      "Julius es gris",
+      "Lily es un león",
+      "Lily es amarillo",
+      "Greg es un león",
+      "Greg es gris",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "gray",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Greg, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color gris. También hay otras posibilidades. Los ejemplos dan gris o amarillo."
+  },
+  {
+    "story": 841,
+    "original": [
+      "Lily es un rinoceronte",
+      "Greg es un rinoceronte",
+      "Greg es amarillo",
+      "Bernhard es un rinoceronte",
+      "Lily es amarillo",
+      "Julius es un león",
+      "Brian es un rinoceronte",
+      "Brian es verde",
+      "Julius es blanco",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "reordered": [
+      "Brian es un rinoceronte",
+      "Brian es verde",
+      "Julius es un león",
+      "Julius es blanco",
+      "Bernhard es un rinoceronte",
+      "Greg es un rinoceronte",
+      "Greg es amarillo",
+      "Lily es un rinoceronte",
+      "Lily es amarillo",
+      "¿Qué color tendría Bernhard?"
+    ],
+    "gold": "green",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Bernhard es el color amarillo. También hay otras posibilidades. Los ejemplos dan verde o amarillo."
+  },
+  {
+    "story": 523,
+    "original": [
+      "Bernhard es una rana",
+      "Bernhard es blanco",
+      "Greg es una rana",
+      "Lily es una rana",
+      "Brian es un cisne",
+      "Greg es amarillo",
+      "Brian es gris",
+      "Lily es amarillo",
+      "Julius es una rana",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es una rana",
+      "Brian es un cisne",
+      "Brian es gris",
+      "Lily es una rana",
+      "Lily es amarillo",
+      "Greg es una rana",
+      "Greg es amarillo",
+      "Bernhard es una rana",
+      "Bernhard es blanco",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "yellow",
+    "prediction": "white",
+    "reply": "Hay colores distintos. Si tomo como referencia a Bernhard, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color blanco. También hay otras posibilidades. Los ejemplos dan amarillo o blanco."
+  },
+  {
+    "story": 370,
+    "original": [
+      "Brian es una rana",
+      "Lily es una rana",
+      "Lily es gris",
+      "Greg es una rana",
+      "Greg es amarillo",
+      "Brian es amarillo",
+      "Bernhard es una rana",
+      "Bernhard es amarillo",
+      "Julius es una rana",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es una rana",
+      "Bernhard es una rana",
+      "Bernhard es amarillo",
+      "Greg es una rana",
+      "Greg es amarillo",
+      "Lily es una rana",
+      "Lily es gris",
+      "Brian es una rana",
+      "Brian es amarillo",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "yellow",
+    "prediction": "yellow",
+    "reply": "Hay colores distintos. Si tomo como referencia a Brian, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color amarillo. También hay otras posibilidades. Los ejemplos dan amarillo o gris."
+  },
+  {
+    "story": 659,
+    "original": [
+      "Julius es un rinoceronte",
+      "Lily es un rinoceronte",
+      "Julius es verde",
+      "Greg es un rinoceronte",
+      "Greg es blanco",
+      "Brian es un cisne",
+      "Bernhard es un rinoceronte",
+      "Brian es verde",
+      "Bernhard es amarillo",
+      "¿Qué color tendría Lily?"
+    ],
+    "reordered": [
+      "Bernhard es un rinoceronte",
+      "Bernhard es amarillo",
+      "Brian es un cisne",
+      "Brian es verde",
+      "Greg es un rinoceronte",
+      "Greg es blanco",
+      "Lily es un rinoceronte",
+      "Julius es un rinoceronte",
+      "Julius es verde",
+      "¿Qué color tendría Lily?"
+    ],
+    "gold": "yellow",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Lily es el color verde. También hay otras posibilidades. Los ejemplos dan amarillo, blanco o verde."
+  },
+  {
+    "story": 760,
+    "original": [
+      "Julius es un león",
+      "Julius es verde",
+      "Lily es un león",
+      "Greg es un león",
+      "Bernhard es una rana",
+      "Bernhard es verde",
+      "Greg es amarillo",
+      "Lily es amarillo",
+      "Brian es un león",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es un león",
+      "Bernhard es una rana",
+      "Bernhard es verde",
+      "Greg es un león",
+      "Greg es amarillo",
+      "Lily es un león",
+      "Lily es amarillo",
+      "Julius es un león",
+      "Julius es verde",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "yellow",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color verde. También hay otras posibilidades. Los ejemplos dan amarillo o verde."
+  },
+  {
+    "story": 808,
+    "original": [
+      "Julius es un rinoceronte",
+      "Lily es un rinoceronte",
+      "Bernhard es una rana",
+      "Bernhard es gris",
+      "Julius es gris",
+      "Brian es un rinoceronte",
+      "Lily es verde",
+      "Greg es un rinoceronte",
+      "Brian es gris",
+      "¿Qué color tendría Greg?"
+    ],
+    "reordered": [
+      "Greg es un rinoceronte",
+      "Brian es un rinoceronte",
+      "Brian es gris",
+      "Bernhard es una rana",
+      "Bernhard es gris",
+      "Lily es un rinoceronte",
+      "Lily es verde",
+      "Julius es un rinoceronte",
+      "Julius es gris",
+      "¿Qué color tendría Greg?"
+    ],
+    "gold": "gray",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Greg es el color gris. También hay otras posibilidades. Los ejemplos dan gris o verde."
+  },
+  {
+    "story": 636,
+    "original": [
+      "Bernhard es un rinoceronte",
+      "Bernhard es amarillo",
+      "Julius es un cisne",
+      "Julius es gris",
+      "Greg es un cisne",
+      "Greg es gris",
+      "Lily es un cisne",
+      "Brian es un cisne",
+      "Lily es verde",
+      "¿Qué color tendría Brian?"
+    ],
+    "reordered": [
+      "Brian es un cisne",
+      "Lily es un cisne",
+      "Lily es verde",
+      "Greg es un cisne",
+      "Greg es gris",
+      "Julius es un cisne",
+      "Julius es gris",
+      "Bernhard es un rinoceronte",
+      "Bernhard es amarillo",
+      "¿Qué color tendría Brian?"
+    ],
+    "gold": "green",
+    "prediction": "gray",
+    "reply": "Hay colores distintos. Si tomo como referencia a Julius, el último ejemplo presentado de esa clase, mi hipótesis para Brian es el color gris. También hay otras posibilidades. Los ejemplos dan verde o gris."
+  },
+  {
+    "story": 584,
+    "original": [
+      "Lily es un cisne",
+      "Bernhard es un cisne",
+      "Lily es verde",
+      "Greg es un león",
+      "Bernhard es verde",
+      "Brian es un cisne",
+      "Brian es blanco",
+      "Greg es verde",
+      "Julius es un cisne",
+      "¿Qué color tendría Julius?"
+    ],
+    "reordered": [
+      "Julius es un cisne",
+      "Brian es un cisne",
+      "Brian es blanco",
+      "Greg es un león",
+      "Greg es verde",
+      "Bernhard es un cisne",
+      "Bernhard es verde",
+      "Lily es un cisne",
+      "Lily es verde",
+      "¿Qué color tendría Julius?"
+    ],
+    "gold": "white",
+    "prediction": "green",
+    "reply": "Hay colores distintos. Si tomo como referencia a Lily, el último ejemplo presentado de esa clase, mi hipótesis para Julius es el color verde. También hay otras posibilidades. Los ejemplos dan blanco o verde."
+  }
+]

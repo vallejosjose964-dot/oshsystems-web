@@ -1,0 +1,244 @@
+{
+  "release": "OSH-FARO-R105-bAbI-1",
+  "date": "2026-12-03",
+  "publisher": "OSH Global Systems, Inc.",
+  "status": "Internal evaluation. Known test set. Controlled Spanish adaptation. Public score reconciliation. No independent execution certification.",
+  "source_doi": "10.48550/arXiv.1502.05698",
+  "source_version": "arXiv:1502.05698v10",
+  "source_table": "3, MemNN AM + NG + NL",
+  "archive": "https://s3.amazonaws.com/text-datasets/babi_tasks_1-20_v1-2.tar.gz",
+  "archive_sha256": "84f5296ab9a1ad0dc9464e08c491d65cd08830fca3acae9ab86f75e0fb81573c",
+  "split": "en / test",
+  "runtime": "Linux, CPython 3.12.16",
+  "private_artifact_fingerprints": {
+    "installer_sha256": "918a44ed13d8bcd46f65088e083bb11f65d982328b7bfc3d417fa2e1f281d904",
+    "adapter_sha256": "c8617f9c4e1cd7b59dc03bb7556f2c6bf067fcd0526510076f93fee27215eafb"
+  },
+  "question_count": 20000,
+  "correct": 19947,
+  "blank": 10,
+  "stories": 6267,
+  "all_correct_stories": 6218,
+  "threshold_per_1000": 950,
+  "replay_with_labels_and_support_columns_removed": "20000/20000 identical predictions",
+  "prior_test_exposure": true,
+  "comparison": "Published reference only. Protocols differ.",
+  "controls": {
+    "no_credit_for_flagged": {
+      "correct": 19244,
+      "tasks_passed": 17
+    },
+    "task20_training_associations_removed": {
+      "correct": 18995,
+      "tasks_passed": 19
+    }
+  },
+  "supplement": {
+    "origin": "Internal Spanish template pairs, separate from bAbI",
+    "variants": 80,
+    "pairs": 40,
+    "both_correct": 40
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "en": "One supporting fact",
+      "es": "Un hecho de apoyo",
+      "test_file_sha256": "55acf66cef2f6d798e2aa1d056e1ec8f24e910ea9215b639450574321132959b",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 2,
+      "en": "Two supporting facts",
+      "es": "Dos hechos de apoyo",
+      "test_file_sha256": "eff93fb9cd81ba02eb765772cf7cc269769ed44ec71cbbbc19cfb16ee5eba0f6",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 3,
+      "en": "Three supporting facts",
+      "es": "Tres hechos de apoyo",
+      "test_file_sha256": "17795c977100baf8188f386522ae301b62d6c1a13efc01b3aea781e588b4d57f",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 4,
+      "en": "Two-place relations",
+      "es": "Relaciones binarias",
+      "test_file_sha256": "07f0ca18ddeea9eed4ba6d59e162adcb0ce44815721114b3540d92825509331e",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 5,
+      "en": "Transfers between people",
+      "es": "Entregas entre personas",
+      "test_file_sha256": "ec825c1c8a76e63a31f0d7a7763cd63740e98332fa9bdf246a19068949bd5f97",
+      "correct": 998,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 98
+    },
+    {
+      "id": 6,
+      "en": "Yes or no",
+      "es": "Sí o no",
+      "test_file_sha256": "b108b16f1eccbd1c24df6dca2649079a7b2f10af7fd12d4c45a3393802de59e3",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 7,
+      "en": "Counting",
+      "es": "Conteo",
+      "test_file_sha256": "a74d1f2b91329b2bae814d41cdac2fbdfdf0328562b7d8afa9a0fa576d461e27",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 85
+    },
+    {
+      "id": 8,
+      "en": "Sets of objects",
+      "es": "Conjuntos de objetos",
+      "test_file_sha256": "362a653c821a580fa315a85243b4f03bfa06fa7e0269b6f8e596f8fe6911646a",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 91
+    },
+    {
+      "id": 9,
+      "en": "Negation",
+      "es": "Negación",
+      "test_file_sha256": "63590aff3f89993db409f0e9a9eb39c2a5b9d5efff99b255d800a891b0044d9f",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 10,
+      "en": "Incomplete information",
+      "es": "Información incompleta",
+      "test_file_sha256": "fde8f20ed0b3ba979058ed391a566af34653f23baab5b2793ee37f87ef4e88b7",
+      "correct": 982,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 98
+    },
+    {
+      "id": 11,
+      "en": "Singular references",
+      "es": "Referencias en singular",
+      "test_file_sha256": "46f3290d0158ce1285a40cd2d793f5a65f86ae5000226e165cbc85a3dfeb2f6f",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 12,
+      "en": "Conjunction",
+      "es": "Conjunción",
+      "test_file_sha256": "6437718f8f9801ce345869e910b896836cdc6fd2d01dc7b4d2df49730703b4b1",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 13,
+      "en": "Plural references",
+      "es": "Referencias en plural",
+      "test_file_sha256": "76a25b684f23c9cc473d8cd1465506168b9a1ec8891cfc59d0bbd87e6a064990",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 14,
+      "en": "Chronology",
+      "es": "Orden temporal",
+      "test_file_sha256": "e3f0b19858ffbec3ed1e49076cc4d1295a89ce146c50318b862f13f202b3caf2",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 99
+    },
+    {
+      "id": 15,
+      "en": "Deduction",
+      "es": "Deducción",
+      "test_file_sha256": "32b77e117fe9acf5f94906684e3b5206de0108e646c76e1da3e022896ec7ee94",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    },
+    {
+      "id": 16,
+      "en": "Induction",
+      "es": "Inducción",
+      "test_file_sha256": "4a11e55366f2a5a859b5a81f683ee23801bdbe71ef984e51adb976bd053e8dcf",
+      "correct": 967,
+      "questions": 1000,
+      "blank": 10,
+      "paper_pct": 100
+    },
+    {
+      "id": 17,
+      "en": "Relative positions",
+      "es": "Posiciones relativas",
+      "test_file_sha256": "9e1e0250ed4ec1831757fab26c04138f81ea557ebf6976a220db879cbed04bac",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 65
+    },
+    {
+      "id": 18,
+      "en": "Size comparisons",
+      "es": "Comparación de tamaños",
+      "test_file_sha256": "d34f70eb7228a276fcb3a7854174fe562c5634f4fb454a39fc3d1ad9934be3ef",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 95
+    },
+    {
+      "id": 19,
+      "en": "Route finding",
+      "es": "Búsqueda de recorridos",
+      "test_file_sha256": "023e391f0d7f79c9e6ae1c46c093e2d0dbd50ab8fbd8965e037a75e3614c20e5",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 36
+    },
+    {
+      "id": 20,
+      "en": "Motivations",
+      "es": "Motivaciones",
+      "test_file_sha256": "bd3bde3788ac14ba0ae095078f7b820fbd2bfa6a34dba9d1d46a34afde9c2729",
+      "correct": 1000,
+      "questions": 1000,
+      "blank": 0,
+      "paper_pct": 100
+    }
+  ]
+}

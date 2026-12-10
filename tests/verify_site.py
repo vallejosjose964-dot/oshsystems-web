@@ -75,7 +75,13 @@ for filename in ('index.html', 'zh.html'):
     assert len(anchors) == len(set(anchors))
     expected = origin + (filename if filename != 'index.html' else '')
     assert [a['href'] for t,a in home.elements if t=='link' and a.get('rel')=='canonical'] == [expected]
-    assert len([1 for t,a in home.elements if t=='option']) == 16
+    if filename == 'zh.html':
+        assert len([1 for t,a in home.elements if t=='option']) == 16
+    else:
+        assert set(ids) <= set(anchors), 'Missing original research sections'
+        assert {'que-es','benchmark3','microcontroladores','negocio','documentos','contacto'} <= set(anchors)
+        assert any(t=='source' and a.get('src')=='./demo.mp4' for t,a in home.elements)
+        assert {a['href'] for t,a in home.elements if t=='a' and 'download' in a} == downloads
     for tag,a in home.elements:
         if tag=='img': assert 'alt' in a
         for key in ('href','src'):
@@ -83,4 +89,4 @@ for filename in ('index.html', 'zh.html'):
             if u.scheme: continue
             if u.path and u.path!='./': assert (ROOT/u.path).is_file(),u.path
             if u.fragment: assert u.fragment in (ids if u.path=='./research.html' else anchors),u
-    print('PASS: '+filename+' links, transfer selector and canonical')
+    print('PASS: '+filename+' links, content and canonical')

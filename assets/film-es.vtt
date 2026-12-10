@@ -1,0 +1,66 @@
+WEBVTT
+
+1
+00:00:00.420 --> 00:00:03.384
+¿Puede una máquina continuar
+donde otra se detuvo?
+
+2
+00:00:03.860 --> 00:00:09.100
+En OSH Global Systems creamos FARO
+para tomar decisiones sin la nube.
+
+3
+00:00:09.140 --> 00:00:13.264
+En esta PC podés ver cómo
+FARO responde una pregunta.
+
+4
+00:00:14.050 --> 00:00:19.110
+Llevamos su proceso de decisión a
+tres familias de microcontroladores.
+
+5
+00:00:19.150 --> 00:00:22.061
+Las tres coincidieron en los
+treinta casos de prueba.
+
+6
+00:00:22.930 --> 00:00:27.020
+En ARM alteramos deliberadamente
+el estado treinta y una veces.
+
+7
+00:00:27.060 --> 00:00:30.096
+El circuito se mantuvo dentro de la
+tolerancia en cada intervención.
+
+8
+00:00:30.250 --> 00:00:33.341
+Después transferimos apenas
+veinte bytes de estado.
+
+9
+00:00:34.000 --> 00:00:39.140
+Con FARO instalado en ambas placas, RISC-V
+continuó donde ARM se había detenido.
+
+10
+00:00:39.180 --> 00:00:43.136
+Las cuatro mil noventa y seis
+decisiones comparadas coincidieron.
+
+11
+00:00:43.940 --> 00:00:49.010
+De vuelta en la PC, evaluamos FARO
+en las tareas públicas de ARC-AGI-2.
+
+12
+00:00:49.050 --> 00:00:53.034
+Acertó las ciento veinte
+en la primera predicción.
+
+13
+00:00:54.050 --> 00:00:59.241
+Asociate con OSH para llevar FARO a
+tu próxima generación de hardware.

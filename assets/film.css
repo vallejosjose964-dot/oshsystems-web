@@ -1,0 +1,12 @@
+details.osh-film{margin:18px auto 28px;border:1px solid #387186;background:#0b2537;color:#ecf8ff;border-radius:14px;scroll-margin-top:92px;overflow:hidden}
+.osh-film>summary{display:flex;align-items:center;justify-content:space-between;gap:15px;cursor:pointer;padding:18px 22px;font:650 clamp(17px,2vw,23px)/1.35 system-ui;list-style:none}
+.osh-film>summary::-webkit-details-marker{display:none}
+.osh-film>summary b{color:#8df1e8;font-size:16px;white-space:nowrap}
+.osh-film>summary:focus-visible{outline:3px solid #85eee5;outline-offset:-4px}
+.osh-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#040d19}
+.osh-film video::cue{font-family:Arial,sans-serif;background:rgba(0,12,26,.93);color:white}
+.osh-film p{padding:14px 20px;margin:0;color:#d3ecf4;font:16px/1.5 system-ui}
+.osh-film p a{color:#8df1e8;text-decoration:underline}
+.story .hero .actions{flex-wrap:wrap}
+@media(max-width:650px){.osh-film>summary{padding:15px}.osh-film p{font-size:14px}}
+.osh-film p.film-scope{padding-top:0;font-size:14px;color:#bed3df}

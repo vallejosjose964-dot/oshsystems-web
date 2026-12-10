@@ -127,7 +127,9 @@ for filename in ('index.html', 'zh.html'):
     assert len(videos) >= 2
     for video in videos:
         assert video.get('preload') == 'none' and 'autoplay' not in video
-        assert (ROOT / video['data-cover']).is_file()
+        assert (ROOT / (video.get('poster') or video['data-cover'])).is_file()
+    assert any(t == 'section' and a.get('id') == 'film' for t,a in page.elements)
+    assert any(v.get('id') == 'osh-film-player' and v.get('poster') and 'controls' in v for v in videos)
     for _, attrs in page.elements:
         for item in attrs.get('srcset', '').split(','):
             if item.strip():

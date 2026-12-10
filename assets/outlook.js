@@ -6,12 +6,6 @@
     video.poster = video.dataset.cover;
     delete video.dataset.cover;
   };
-  const film = document.getElementById('film');
-  const loadFilmCover = () => {
-    if (film.open) show(film.querySelector('video'));
-  };
-  film.addEventListener('toggle', loadFilmCover);
-  loadFilmCover();
   const demo = document.querySelector('#benchmark-video, .pc-film');
   if (demo && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {

@@ -128,7 +128,11 @@ for filename in ('index.html', 'zh.html'):
     for video in videos:
         assert video.get('preload') == 'none' and 'autoplay' not in video
         assert (ROOT / (video.get('poster') or video['data-cover'])).is_file()
-    assert any(t == 'section' and a.get('id') == 'film' for t,a in page.elements)
+    emblem = next(i for i,(t,a) in enumerate(page.elements)
+                  if t == 'img' and a.get('src') == './assets/light/orbit.webp')
+    film = next(i for i,(t,a) in enumerate(page.elements)
+                if t == 'section' and a.get('id') == 'film')
+    assert emblem < film, 'Keep the original OSH emblem above the visible film'
     assert any(v.get('id') == 'osh-film-player' and v.get('poster') and 'controls' in v for v in videos)
     for _, attrs in page.elements:
         for item in attrs.get('srcset', '').split(','):

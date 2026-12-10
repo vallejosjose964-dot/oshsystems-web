@@ -75,9 +75,14 @@ for filename in ('index.html', 'zh.html'):
     assert len(anchors) == len(set(anchors))
     expected = origin + (filename if filename != 'index.html' else '')
     assert [a['href'] for t,a in home.elements if t=='link' and a.get('rel')=='canonical'] == [expected]
+    records = [(a['value'],a['data-status'],a['data-action'],a['data-error'])
+               for t,a in home.elements if t=='option' and 'data-status' in a]
+    assert len(records)==16 and len({r[0] for r in records})==16
     if filename == 'zh.html':
-        assert len([1 for t,a in home.elements if t=='option']) == 16
+        assert records==english_records
     else:
+        english_records=records
+        english_anchors=set(anchors)
         assert set(ids) <= set(anchors), 'Missing original research sections'
         assert {'que-es','benchmark3','microcontroladores','negocio','documentos','contacto'} <= set(anchors)
         assert any(t=='source' and a.get('src')=='./demo.mp4' for t,a in home.elements)
@@ -88,7 +93,9 @@ for filename in ('index.html', 'zh.html'):
             u=urlsplit(a.get(key,''))
             if u.scheme: continue
             if u.path and u.path!='./': assert (ROOT/u.path).is_file(),u.path
-            if u.fragment: assert u.fragment in (ids if u.path=='./research.html' else anchors),u
+            if u.fragment:
+                targets={'./index.html':english_anchors,'./research.html':ids,'':anchors}
+                assert u.fragment in targets[u.path],u
     print('PASS: '+filename+' links, content and canonical')
 
 # Keep the introduction, film and migration ahead of the later experiments.

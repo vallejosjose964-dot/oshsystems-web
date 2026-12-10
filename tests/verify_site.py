@@ -11,7 +11,7 @@ class Page(HTMLParser):
         super().__init__(); self.elements=[]
     def handle_starttag(self, tag, attrs):
         self.elements.append((tag,dict(attrs)))
-p=Page(); content=(ROOT/'index.html').read_text();p.feed(content)
+p=Page(); content=(ROOT/'research.html').read_text();p.feed(content)
 m=json.loads((ROOT/'preservation-manifest.json').read_text())
 for name,digest in m['original_files'].items():
     assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest, 'Changed original: '+name
@@ -38,7 +38,7 @@ print(f'PASS: HTML {len(content.encode()):,} bytes; no binary payloads or placeh
 # Discovery URLs must agree with the existing custom domain and canonical page.
 origin = 'https://' + (ROOT/'CNAME').read_text().strip() + '/'
 canonical = [a.get('href') for tag,a in p.elements if tag=='link' and a.get('rel')=='canonical']
-assert canonical == [origin], 'Canonical differs from custom domain'
+assert canonical == [origin+'research.html'], 'Canonical differs from custom domain'
 robots = (ROOT/'robots.txt').read_text()
 assert 'User-agent: *' in robots and 'Allow: /' in robots, 'Expected public crawling policy'
 assert 'Disallow:' not in robots, 'Unexpected crawl exclusion'
@@ -47,13 +47,14 @@ sitemap = ET.parse(ROOT/'sitemap.xml').getroot()
 ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
 assert sitemap.tag == '{http://www.sitemaps.org/schemas/sitemap/0.9}urlset'
 locations = [node.text for node in sitemap.findall('s:url/s:loc', ns)]
-assert locations == [origin], 'Sitemap must include only the public homepage'
+assert locations == [origin, origin+'zh.html', origin+'research.html'], 'Missing public page'
 assert not sitemap.findall('.//s:lastmod', ns), 'No invented modification date'
 print('PASS: robots.txt, sitemap.xml, CNAME and canonical consistently use '+origin)
 
 
 # Every public PDF retained in this repository must be discoverable in the library.
 library = content.split('id="report-list">', 1)[1].split('</section>', 1)[0]
+library = content[content.index('id="documentos"'):content.index('id="report-list"')] + library
 current_report = (ROOT/'benchmarks/r106/index.html').read_text()
 archive_report = (ROOT/'benchmarks/r105/index.html').read_text()
 assert './benchmarks/r106/index.html' in library
@@ -66,3 +67,20 @@ for pdf in ROOT.rglob('*.pdf'):
     else:
         assert './'+relative in library, 'PDF missing from library: '+str(pdf)
 print('PASS: All public PDF files are discoverable in the evidence library.')
+
+for filename in ('index.html', 'zh.html'):
+    home = Page()
+    home.feed((ROOT/filename).read_text())
+    anchors = [a['id'] for _,a in home.elements if 'id' in a]
+    assert len(anchors) == len(set(anchors))
+    expected = origin + (filename if filename != 'index.html' else '')
+    assert [a['href'] for t,a in home.elements if t=='link' and a.get('rel')=='canonical'] == [expected]
+    assert len([1 for t,a in home.elements if t=='option']) == 16
+    for tag,a in home.elements:
+        if tag=='img': assert 'alt' in a
+        for key in ('href','src'):
+            u=urlsplit(a.get(key,''))
+            if u.scheme: continue
+            if u.path and u.path!='./': assert (ROOT/u.path).is_file(),u.path
+            if u.fragment: assert u.fragment in (ids if u.path=='./research.html' else anchors),u
+    print('PASS: '+filename+' links, transfer selector and canonical')

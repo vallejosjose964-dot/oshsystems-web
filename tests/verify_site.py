@@ -133,3 +133,15 @@ for filename in ('index.html', 'zh.html'):
             if item.strip():
                 assert (ROOT / item.split()[0]).is_file(), item
 print('PASS: bilingual vision, folded business details and deferred media')
+
+# Each market has readable HTML even when interactive tabs are unavailable.
+for filename in ('index.html', 'zh.html'):
+    page = Page()
+    page.feed((ROOT / filename).read_text())
+    cases = [a['aria-controls'] for t,a in page.elements
+             if t == 'button' and a.get('id','').startswith('portfolio-tab-')]
+    panels = [a['id'] for _,a in page.elements if a.get('class') == 'om-case' and 'hidden' not in a]
+    assert len(set(cases)) == 8 and cases == panels
+    routes = {a.get('data-commercial-interest') for _,a in page.elements}
+    assert {'Architecture licensing','OEM / platform partnership','Strategic investment'} <= routes
+print('PASS: eight application examples and commercial contact routes in both languages')

@@ -24,3 +24,69 @@ video[data-cover]{aspect-ratio:16/9;background:#061627}
  .osh-plans details>div{padding:0 16px 18px}
  .story .hero-orbital *,.story .hero-orbital::before,.story .hero-orbital::after{animation:none!important}
 }
+
+/* Business overview. The eight examples remain readable without JavaScript. */
+.osh-market#negocio,.osh-market#partners{background:#edf4f2;color:#103042;padding:clamp(26px,4vw,64px) 0;scroll-margin-top:90px;font:400 16px/1.5 system-ui}
+#partners .om-inner{padding:0 4%}
+.osh-market .om-inner :is(h2,h3,p){margin:0;color:inherit;max-width:none}
+.osh-market .om-inner p{font:400 clamp(16px,1.12vw,18px)/1.5 system-ui}
+.osh-market .om-inner h3{font:650 clamp(22px,2vw,32px)/1.17 system-ui;letter-spacing:-.025em}
+.osh-market .om-inner h2{font:670 clamp(34px,4.35vw,72px)/1.04 system-ui;letter-spacing:-.048em}
+.osh-market h2 em{display:block;font-style:normal;color:#007370}
+.osh-market .om-inner [id]{scroll-margin-top:100px}
+.om-line,.om-intro,.om-close>div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.om-line{padding:13px 0;border-block:1px solid #98b4b7}
+.om-tag{font:700 12px/1.5 system-ui;letter-spacing:.095em;text-transform:uppercase}
+.osh-market .om-line a,.osh-market .om-proof a{color:#056662;text-underline-offset:4px}
+.om-intro{margin:26px 0}
+.om-intro h2{flex:1.2 1 350px}
+.om-intro p{flex:1 1 290px}
+.om-demo,.om-close{color:#f5ffff;background:#0b2639;border-radius:16px;padding:clamp(17px,2.5vw,38px)}
+.om-demo{display:grid;grid-template-columns:1.1fr 1fr;gap:4%;align-items:center}
+.om-demo #faro-application-landscape{position:relative;min-width:0}
+.om-tabs:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:10px 124px}
+.om-tabs button{background:#12364b;color:white;border:1px solid #52788a;border-radius:9px;padding:9px 4px;cursor:pointer;font:600 15px/1.2 system-ui;min-height:45px;overflow-wrap:anywhere}
+.om-tabs button:hover{border-color:#80ffee}
+.om-tabs button[aria-selected=true],.om-close a:first-child{background:#86f2df;color:#082535;border-color:#86f2df}
+.om-hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:96px;height:96px;display:grid;align-content:center;text-align:center;font:700 23px system-ui;letter-spacing:.04em;border:1px solid #70e6d8;border-radius:50%;box-shadow:0 0 0 9px #69ebde15,0 0 34px #49e4db33;pointer-events:none}
+.om-hub small{font:600 10px system-ui;letter-spacing:.16em}
+.om-demo .om-tag,.om-hub small,.om-case b{color:#86f2df}
+.osh-market .om-case h3{margin:10px 0}
+.osh-market .om-case p+p{margin-top:12px}
+.om-case b{display:block;font-size:14px}
+.om-proof,#commercial-routes:has(.om-model){margin:28px 0}
+.osh-market .om-proof h3{margin-bottom:14px}
+.om-proof a{display:grid;grid-template-columns:24% 1fr;gap:14px;padding:11px 0;border-top:1px solid #aec4c4;text-decoration:none}
+.om-proof a span{color:#193749}
+.om-proof a:hover b{text-decoration:underline}
+.om-model{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:16px}
+.om-model>div{border-top:2px solid #178981;padding-top:10px}
+.om-model b{display:block;margin-bottom:5px;font-size:18px}
+.osh-market .om-close p{margin:10px 0 18px;max-width:75ch}
+.om-close>div{justify-content:flex-start}
+.osh-market .om-close a{display:block;padding:12px 17px;border:1px solid #86f2df;border-radius:7px;font:650 16px/1.28 system-ui;text-decoration:none;color:white}
+.osh-market .om-close a:first-child{color:#082535}
+.osh-market .om-close a:hover{text-decoration:underline}
+.osh-market :is(a,button,summary,.om-case):focus-visible{outline:3px solid #df8615;outline-offset:3px}
+.osh-market .osh-plans{margin-bottom:20px}
+#negocio .osh-plans>details>div:not(.om-archive) p{color:#e3f1f6;margin:8px 0}
+.om-demo:not(:has(.om-tabs[role])){display:block}
+.om-demo:not(:has(.om-tabs[role])) .om-hub{display:none}
+.om-case+.om-case:not([role]){margin-top:24px}
+@media(max-width:960px){
+ .om-demo{grid-template-columns:1fr;gap:22px}
+ .om-demo #faro-application-landscape{width:100%;max-width:620px;margin:auto}
+ .om-model{grid-template-columns:1fr;gap:15px}
+}
+@media(max-width:600px){
+ .om-tabs:not([hidden]){gap:8px}
+ .om-hub{position:static;transform:none;width:auto;height:auto;border:0;box-shadow:none;display:flex;align-items:center;justify-content:center;gap:9px;margin-bottom:14px}
+ .om-proof a{grid-template-columns:1fr;gap:3px}
+ .om-close a{width:100%;text-align:center}
+ .om-intro{margin:18px 0}
+ .om-tabs button{font-size:14px}
+}
+.om-proof a b{text-decoration:underline;text-underline-offset:4px}
+.om-proof a:hover b{text-decoration-thickness:2px}
+.om-tabs button{hyphens:auto}
+@media(max-width:365px){.om-tabs button{font-size:13px}}

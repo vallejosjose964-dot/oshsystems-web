@@ -90,3 +90,18 @@ video[data-cover]{aspect-ratio:16/9;background:#061627}
 .om-proof a:hover b{text-decoration-thickness:2px}
 .om-tabs button{hyphens:auto}
 @media(max-width:365px){.om-tabs button{font-size:13px}}
+
+/* The commercial plan stays collapsed until the reader opens it. */
+.osh-market #roadmap h3{margin:22px 0 10px;font-size:clamp(19px,1.6vw,24px);color:#f2fbff}
+.osh-market #roadmap h3:first-child{margin-top:6px}
+#roadmap .year-plan{list-style:none;padding:0;margin:22px 0}
+#roadmap .year-plan li{display:grid;grid-template-columns:4.3em 1fr;gap:10px;position:relative;border-left:2px solid #408984;padding:0 0 19px 20px}
+#roadmap .year-plan li:last-child{border-color:transparent;padding-bottom:0}
+#roadmap .year-plan li:before{content:"";position:absolute;left:-6px;top:7px;width:10px;height:10px;border-radius:50%;background:#86f2df}
+#roadmap .year-plan b{font-variant-numeric:tabular-nums;color:#86f2df}
+.osh-market #roadmap .year-plan p{margin:5px 0 0}
+.osh-market #roadmap a.strategy-file{display:inline-block;background:#86f2df;color:#082535;text-decoration:none;border-radius:7px;padding:13px 16px;font-weight:650;line-height:1.4}
+.osh-market #roadmap a.strategy-file:hover{text-decoration:underline}
+#roadmap .strategy-talk{display:block;width:fit-content;margin-top:16px}
+@media(max-width:540px){#roadmap .year-plan li{grid-template-columns:1fr;gap:3px}}
+#roadmap .year-plan strong{display:block;font:650 clamp(17px,1.3vw,20px)/1.45 system-ui;letter-spacing:normal;margin:0}

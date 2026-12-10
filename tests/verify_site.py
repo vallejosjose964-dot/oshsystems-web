@@ -52,7 +52,9 @@ assert not sitemap.findall('.//s:lastmod', ns), 'No invented modification date'
 print('PASS: robots.txt, sitemap.xml, CNAME and canonical consistently use '+origin)
 
 
-# Every public PDF retained in this repository must be discoverable in the library.
+# Technical PDFs remain in the research library. The two commercial plans
+# are distributed through their respective business sections.
+strategies = {'index.html':'OSH-Strategy-12M-EN.pdf','zh.html':'OSH-Strategy-12M-ZH.pdf'}
 library = content.split('id="report-list">', 1)[1].split('</section>', 1)[0]
 library = content[content.index('id="documentos"'):content.index('id="report-list"')] + library
 current_report = (ROOT/'benchmarks/r106/index.html').read_text()
@@ -61,16 +63,23 @@ assert './benchmarks/r106/index.html' in library
 assert '../r105/index.html' in current_report
 for pdf in ROOT.rglob('*.pdf'):
     relative = pdf.relative_to(ROOT).as_posix()
-    if relative.startswith('benchmarks/r105/'):
+    if relative in strategies.values():
+        assert pdf.read_bytes().startswith(b'%PDF-')
+    elif relative.startswith('benchmarks/r105/'):
         archive_text = archive_report + (ROOT/'benchmarks/r105/report.js').read_text()
         assert pdf.name in archive_text, 'PDF missing from R105 archive: '+str(pdf)
     else:
         assert './'+relative in library, 'PDF missing from library: '+str(pdf)
-print('PASS: All public PDF files are discoverable in the evidence library.')
+print('PASS: All research PDF files are discoverable in the evidence library.')
 
 for filename in ('index.html', 'zh.html'):
     home = Page()
-    home.feed((ROOT/filename).read_text())
+    html = (ROOT/filename).read_text()
+    home.feed(html)
+    plan = html.split('<details id="roadmap">',1)[1].split('</details>',1)[0]
+    assert plan.count('<li><b>') == 6 and '11–12' in plan
+    assert 'href="./'+strategies[filename]+'" download' in plan
+    assert html.index('id="roadmap"') < html.index('class="om-close"')
     anchors = [a['id'] for _,a in home.elements if 'id' in a]
     assert len(anchors) == len(set(anchors))
     expected = origin + (filename if filename != 'index.html' else '')
@@ -86,7 +95,7 @@ for filename in ('index.html', 'zh.html'):
         assert set(ids) <= set(anchors), 'Missing original research sections'
         assert {'que-es','benchmark3','microcontroladores','negocio','documentos','contacto'} <= set(anchors)
         assert any(t=='source' and a.get('src')=='./demo.mp4' for t,a in home.elements)
-        assert {a['href'] for t,a in home.elements if t=='a' and 'download' in a} == downloads | {'./assets/wechat-osh.png'}
+        assert {a['href'] for t,a in home.elements if t=='a' and 'download' in a} == downloads | {'./assets/wechat-osh.png', './'+strategies[filename]}
     for tag,a in home.elements:
         if tag=='img': assert 'alt' in a
         for key in ('href','src'):

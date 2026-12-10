@@ -1,0 +1,24 @@
+/* Display the original portrait at its native aspect ratio. */
+#founder.f26-founder .f26-founder-photo,
+.story #founder .f26-founder-photo{width:min(100%,300px);max-width:300px;justify-self:center;align-self:start;margin-inline:auto;overflow:hidden;border-radius:14px}
+#founder.f26-founder .f26-founder-photo img,
+.story #founder .f26-founder-photo img,
+#founder img.portrait{display:block;width:100%;height:auto;max-height:none;aspect-ratio:1122/1402;object-fit:contain;filter:none;transform:none;image-rendering:auto}
+#founder img.portrait{max-width:300px;justify-self:center}
+#founder .wx-jump,.contact .wx-jump{display:inline-block;margin:12px 14px 12px 0;color:#83efc2;font:650 16px/1.45 system-ui;text-decoration:underline;text-underline-offset:4px}
+#wechat.wx-card{display:flex;align-items:center;flex-wrap:wrap;gap:22px;max-width:680px;padding:clamp(16px,2vw,25px);margin:24px 0 0;background:#092638;color:#f5fbff;border:1px solid #467265;border-radius:16px;scroll-margin-top:100px;text-align:left;overflow-wrap:anywhere}
+#wechat.wx-card>div{flex:1 1 220px;min-width:0}
+#wechat .wx-qr{display:block;flex:none;margin:0;padding:0;border:0;background:white;max-width:100%;border-radius:9px;overflow:hidden}
+#wechat .wx-qr img{display:block;width:180px;max-width:100%;height:auto}
+#wechat h3{font:700 23px/1.22 system-ui;letter-spacing:normal;color:white;margin:0 0 10px}
+#wechat p,#wechat .wx-tools a,#wx-note{font:400 16px/1.48 system-ui;letter-spacing:normal;color:#deebf3;margin:6px 0}
+#wechat #wx-id{font:700 20px/1.4 system-ui;color:#8ff2c4;user-select:all}
+#wechat .wx-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px 15px;margin-top:16px}
+#wechat .wx-tools a{color:#99f1ca;text-decoration:underline;text-underline-offset:4px}
+#wx-copy{font:650 15px/1.4 system-ui;color:#05281d;background:#92efbf;border:0;border-radius:7px;padding:11px 14px;cursor:pointer}
+#wx-copy[hidden],#wx-note:empty{display:none}
+#wx-note{display:block}
+@media(max-width:760px){
+ #founder.f26-founder .f26-founder-photo,.story #founder .f26-founder-photo,#founder img.portrait{width:min(100%,246px);margin-inline:auto}
+ #wechat .wx-qr{margin-inline:auto}
+}

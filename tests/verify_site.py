@@ -86,7 +86,7 @@ for filename in ('index.html', 'zh.html'):
         assert set(ids) <= set(anchors), 'Missing original research sections'
         assert {'que-es','benchmark3','microcontroladores','negocio','documentos','contacto'} <= set(anchors)
         assert any(t=='source' and a.get('src')=='./demo.mp4' for t,a in home.elements)
-        assert {a['href'] for t,a in home.elements if t=='a' and 'download' in a} == downloads
+        assert {a['href'] for t,a in home.elements if t=='a' and 'download' in a} == downloads | {'./assets/wechat-osh.png'}
     for tag,a in home.elements:
         if tag=='img': assert 'alt' in a
         for key in ('href','src'):

@@ -90,3 +90,21 @@ for filename in ('index.html', 'zh.html'):
             if u.path and u.path!='./': assert (ROOT/u.path).is_file(),u.path
             if u.fragment: assert u.fragment in (ids if u.path=='./research.html' else anchors),u
     print('PASS: '+filename+' links, content and canonical')
+
+# Keep the introduction, film and migration ahead of the later experiments.
+for filename in ('index.html','research.html'):
+    page=Page()
+    page.feed((ROOT/filename).read_text())
+    library=[(tag,a) for tag,a in page.elements if a.get('id')=='documentos']
+    assert len(library)==1 and library[0][0]=='details' and 'open' not in library[0][1]
+    if filename=='index.html':
+        order=[a['id'] for _,a in page.elements if 'id' in a]
+        assert len(order)==len(set(order))
+        route=['que-es','benchmark-video','microcontroladores','physical-migrations',
+               'isa-independence','state-resilience','faro-20b-final','faro-vs-llms',
+               'negocio','documentos','founder']
+        assert sorted(route,key=order.index)==route
+        for _,attrs in page.elements:
+            for key in ('aria-controls','aria-labelledby','aria-describedby'):
+                assert all(i in order for i in attrs.get(key,'').split())
+print('PASS: original film, chapter order and collapsed libraries')

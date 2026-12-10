@@ -1,0 +1,72 @@
+/* Reading order and expandable technical records */
+html:has(.story){scroll-behavior:auto}
+.story .mast{backdrop-filter:none;background:#071829}
+.story .hero,.story #que-es,.story #benchmark3,.story #microcontroladores,.story #negocio,.story #founder,.story #contacto{padding-block:clamp(32px,4vw,64px);min-height:0}
+.story .hero-use,.story .hero-lead{max-width:64ch}
+.story .iv-hero-foot a,.brief-links a{text-decoration:underline;text-underline-offset:4px}
+.story .iv-hero-foot a{color:#abf5fa;font-size:15px}
+.story .hero .iv-title{font-size:clamp(38px,5vw,72px);line-height:1.04}
+.story .hero-plate,.story .hero-orbital{max-width:410px;margin-inline:auto}
+.story .orbit{animation:none}
+.story .iv-index{margin-top:26px}
+.story .bench-film{max-width:920px;margin:24px auto}
+.story .bench-layout.single-result{grid-template-columns:minmax(0,1fr)}
+.story .bench-intro{margin-bottom:20px}
+.story #benchmark3{background:#f2f8fa;color:#122d42}
+.story #benchmark3 h2,.story #microcontroladores h2{font-size:clamp(32px,3.65vw,54px);line-height:1.1}
+.story .chapter,.shelf{background:#0a2031;color:#edf7ff;border-block-start:1px solid #274353;padding:clamp(32px,4vw,58px) 0}
+.story #boards,.story #resilience,.story #control-tests{background:#0f293b}
+.chapter .chapter-tag,.shelf summary small,.boards small{display:block;color:#80e3eb;font:650 12px/1.55 system-ui,sans-serif;letter-spacing:.12em}
+.story .chapter>.wrap>h2{font-size:clamp(30px,3.3vw,48px);line-height:1.1;letter-spacing:-.033em;max-width:30ch;color:white;margin:10px 0 14px;text-wrap:balance}
+.chapter .chapter-copy{font:400 clamp(16px,1.33vw,19px)/1.62 system-ui,sans-serif;color:#d1e0ea;max-width:78ch;margin:0 0 24px}
+.story .boards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-block:26px}
+.boards a{display:grid;align-content:start;gap:7px;color:#d1e1ec;line-height:1.55}
+.boards a:hover b,.results-nav a:hover{text-decoration:underline}
+.boards b{font-size:23px;color:white}
+.boards img{width:100%;height:clamp(150px,15vw,218px);object-fit:cover;border-radius:10px;margin-bottom:9px}
+.story .results-nav{display:flex;flex-wrap:wrap;gap:10px 26px;padding-block:20px}
+.results-nav a{color:#9ceff5;font-size:16px}
+.read-more>summary,.shelf>summary{display:flex;align-items:center;justify-content:space-between;gap:18px;cursor:pointer;list-style:none}
+.read-more>summary::-webkit-details-marker,.shelf>summary::-webkit-details-marker{display:none}
+.read-more>summary{margin:10px auto;padding:16px 19px;background:#eaf5f7;color:#113449;border:1px solid #b9d4dc;border-radius:9px;font:650 16px/1.45 system-ui,sans-serif;text-align:left;letter-spacing:normal}
+main>.read-more>summary,.chapter>.read-more>summary{width:min(1180px,90%)}
+main>.read-more>summary,.chapter>.read-more>summary,#negocio .read-more>summary{background:#143447;color:#ecfcff;border-color:#406174}
+.read-more>summary:hover,.shelf>summary:hover{outline:1px solid #48c3cc}
+.read-more>summary::after,.shelf>summary::after{content:'+';flex:none;font:400 26px/1 system-ui}
+.read-more[open]>summary::after,.shelf[open]>summary::after{content:'−'}
+.shelf>summary{padding:22px;border:1px solid #447383;border-radius:12px}
+.shelf summary strong{display:block;font:650 clamp(23px,3vw,38px)/1.16 system-ui;letter-spacing:-.03em;margin:10px 0}
+.shelf summary span span{font:400 16px/1.55 system-ui;color:#c9dfe9}
+.shelf .rule{padding:24px 0}
+.brief-links{margin:0 0 22px;color:inherit}
+.story #founder .f26-founder-grid{grid-template-columns:minmax(220px,330px) minmax(0,1fr);align-items:start;gap:clamp(24px,5vw,72px)}
+.story #founder .f26-founder-photo{width:100%;max-width:330px;margin:0 auto;border-radius:17px;overflow:hidden;border:1px solid #466578;padding:0;box-shadow:0 9px 28px #00122044}
+.story #founder .f26-founder-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1.08;object-fit:cover;object-position:center 15%;filter:contrast(1.04) saturate(.9);border:0}
+.story #founder .f26-founder-photo figcaption{padding:17px;background:#102c41}
+.story #founder .f26-founder-heading h2{font-size:clamp(31px,3.6vw,52px)}
+.story :is(section,details,nav)[id],#documentos{scroll-margin-top:88px}
+.story :is(.chapter,.shelf,.read-more,.f26-founder-copy){overflow-wrap:anywhere}
+.story .chapter :is(.hsr-section,.isa14,.faro-parity,.iv-stage,.o31){overflow-wrap:normal}
+@media(max-width:760px){
+ .story .boards{grid-template-columns:1fr;gap:22px}
+ .boards a{grid-template-columns:100px 1fr;column-gap:14px}
+ .boards img{grid-row:1/4;height:110px}
+ .boards b{font-size:19px}
+ .boards span{font-size:15px}
+ .story #founder .f26-founder-grid{display:grid;grid-template-columns:1fr}
+ .story #founder .f26-founder-photo{max-width:235px}
+ .story .hero-plate{max-width:215px}
+ .story .hero .iv-title{font-size:clamp(32px,8.9vw,46px)}
+ .story .chapter .chapter-copy{font-size:16px}
+ .read-more>summary{padding:13px 14px;font-size:15px}
+ .shelf>summary{padding:16px}
+ .story .results-nav{gap:8px 17px}
+ .story .results-nav a{font-size:15px}
+ .story #negocio .cv3-intro h2{font-size:34px}
+ .story .bench-film{min-width:0}
+}
+.story .boards a{text-decoration:none}
+.story .boards a:focus-visible,.story summary:focus-visible,.shelf summary:focus-visible{outline:3px solid #0c91a7;outline-offset:3px}
+.story .journey-stations button[aria-selected=false] .journey-station-index{color:#285e65}
+.story .boards a:focus-visible b{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.story *{animation:none!important;transition:none!important}}

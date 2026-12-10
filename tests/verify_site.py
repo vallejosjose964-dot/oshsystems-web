@@ -115,3 +115,21 @@ for filename in ('index.html','research.html'):
             for key in ('aria-controls','aria-labelledby','aria-describedby'):
                 assert all(i in order for i in attrs.get(key,'').split())
 print('PASS: original film, chapter order and collapsed libraries')
+
+# Protect the lightweight first visit on both landing pages.
+for filename in ('index.html', 'zh.html'):
+    page = Page()
+    page.feed((ROOT / filename).read_text())
+    assert any(a.get('id') == 'vision' for _, a in page.elements)
+    folded = {a.get('id') for t, a in page.elements if t == 'details' and 'open' not in a}
+    assert {'roadmap', 'intellectual-property'} <= folded
+    videos = [a for t, a in page.elements if t == 'video']
+    assert len(videos) >= 2
+    for video in videos:
+        assert video.get('preload') == 'none' and 'autoplay' not in video
+        assert (ROOT / video['data-cover']).is_file()
+    for _, attrs in page.elements:
+        for item in attrs.get('srcset', '').split(','):
+            if item.strip():
+                assert (ROOT / item.split()[0]).is_file(), item
+print('PASS: bilingual vision, folded business details and deferred media')

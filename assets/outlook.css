@@ -1,0 +1,26 @@
+#vision.osh-vision{margin:24px 0;padding:18px 24px;border-left:3px solid #76e8e1;background:#102c40;color:#f1f9ff;border-radius:0 9px 9px 0;scroll-margin-top:100px}
+#vision.osh-vision :is(h2,h3){color:white;font:650 clamp(24px,2.3vw,35px)/1.18 system-ui;letter-spacing:-.02em;margin:6px 0 12px}
+#vision.osh-vision p,.osh-plans details p,#negocio .osh-plans details p{font:400 clamp(16px,1.2vw,18px)/1.54 system-ui;color:#d4e6ef;max-width:83ch;margin:7px 0}
+#vision.osh-vision .outlook-label{color:#83efe1;font-size:12px;font-weight:700;letter-spacing:.12em}
+.osh-plans{margin:18px 0 30px;display:grid;gap:10px}
+.osh-plans details{background:#102c40;color:#f1f9ff;border:1px solid #427081;border-radius:10px;scroll-margin-top:100px}
+.osh-plans summary{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:16px 20px;list-style:none;cursor:pointer;color:white;font:650 clamp(16px,1.4vw,20px)/1.35 system-ui}
+.osh-plans summary::-webkit-details-marker{display:none}
+.osh-plans summary::after{content:'+';font-size:24px;color:#83efe1}
+.osh-plans details[open]>summary::after{content:'−'}
+.osh-plans details>div{padding:0 22px 24px}
+.osh-plans :is(ol,ul){padding-left:24px;margin:14px 0}
+.osh-plans li{padding:8px 0 8px 4px;line-height:1.5}
+.osh-plans li::marker,.osh-plans li strong{color:#8bf2df}
+.osh-plans details a,#negocio .osh-plans details a{color:white;text-decoration:underline;text-underline-offset:4px}
+.osh-plans :is(summary,a):focus-visible{outline:3px solid #f5bd62;outline-offset:2px}
+.original-photo,.original-photo picture{display:block}
+:lang(zh-Hans) .original-photo{width:min(300px,100%);justify-self:center}
+:lang(zh-Hans) #founder .original-photo img{margin-inline:auto;width:100%}
+video[data-cover]{aspect-ratio:16/9;background:#061627}
+@media(max-width:760px){
+ #vision.osh-vision{padding:15px 16px}
+ .osh-plans summary{padding:14px}
+ .osh-plans details>div{padding:0 16px 18px}
+ .story .hero-orbital *,.story .hero-orbital::before,.story .hero-orbital::after{animation:none!important}
+}

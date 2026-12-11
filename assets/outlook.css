@@ -105,3 +105,5 @@ video[data-cover]{aspect-ratio:16/9;background:#061627}
 #roadmap .strategy-talk{display:block;width:fit-content;margin-top:16px}
 @media(max-width:540px){#roadmap .year-plan li{grid-template-columns:1fr;gap:3px}}
 #roadmap .year-plan strong{display:block;font:650 clamp(17px,1.3vw,20px)/1.45 system-ui;letter-spacing:normal;margin:0}
+
+.om-case .pilot-study{margin:12px 0}.om-case .pilot-study summary{cursor:pointer;color:#86f2df}.om-case .pilot-study p{margin-top:10px}.om-case .pilot-report a{color:#a9f6e9}.om-case .pilot-report small{display:block;color:#dfebef}.pilot-report code{overflow-wrap:anywhere}

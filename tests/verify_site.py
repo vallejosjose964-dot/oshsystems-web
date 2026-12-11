@@ -61,9 +61,11 @@ current_report = (ROOT/'benchmarks/r106/index.html').read_text()
 archive_report = (ROOT/'benchmarks/r105/index.html').read_text()
 assert './benchmarks/r106/index.html' in library
 assert '../r105/index.html' in current_report
+pilot_report = "OSH_FARO_Post_Quantum.pdf"
+pilot_digest = hashlib.sha256((ROOT / pilot_report).read_bytes()).hexdigest()
 for pdf in ROOT.rglob('*.pdf'):
     relative = pdf.relative_to(ROOT).as_posix()
-    if relative in strategies.values():
+    if relative in strategies.values() or relative == pilot_report:
         assert pdf.read_bytes().startswith(b'%PDF-')
     elif relative.startswith('benchmarks/r105/'):
         archive_text = archive_report + (ROOT/'benchmarks/r105/report.js').read_text()
@@ -76,6 +78,8 @@ for filename in ('index.html', 'zh.html'):
     home = Page()
     html = (ROOT/filename).read_text()
     home.feed(html)
+    pilot = html.split('id="case-security"', 1)[1].split('</div>', 1)[0]
+    assert f'href="./{pilot_report}"' in pilot and pilot_digest in pilot, 'Pilot report link or SHA-256 mismatch'
     plan = html.split('<details id="roadmap">',1)[1].split('</details>',1)[0]
     assert plan.count('<li><b>') == 6 and '11–12' in plan
     assert 'href="./'+strategies[filename]+'" download' in plan
